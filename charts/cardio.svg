@@ -155,7 +155,7 @@
 <rect x="346" y="541" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="434" y="541" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="522" y="541" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="541" width="84" height="23" rx="4" fill="#e8edf1"/>
+<g><title>Sun 17:00 · 48% full · 1 dates</title><rect x="610" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="652" y="556" text-anchor="middle" font-size="11" fill="#17252d">48% · 1</text></g>
 <text x="66" y="583" text-anchor="end" font-size="12">18:00</text>
 <rect x="82" y="567" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="170" y="567" width="84" height="23" rx="4" fill="#e8edf1"/>
