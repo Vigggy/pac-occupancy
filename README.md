@@ -25,6 +25,8 @@ python tracker.py charts
 
 ## Manage collection
 
+The [Cloudflare timer](scheduler/) is ready for deployment. GitHub still provides the schedule until the Cloudflare cutover.
+
 Set the repository Actions variable `PAC_COLLECTION_ENABLED` to `true` to collect snapshots. Clearing the variable stops live requests. To fetch a snapshot on demand, use **Run workflow** and select **Collect one live snapshot**.
 
 [calendar.json](calendar.json) contains verified fall 2026 regular-class dates and hours. Add confirmed opening hours for each new term using the [academic calendar](https://uwaterloo.ca/important-dates/undergraduate) and [PAC fitness centre hours](https://athletics.uwaterloo.ca/sports/2010/7/21/Facility_Hours.aspx). Add reading weeks, holidays, and special hours or closures to the exclusions. Chart cells remain blank outside configured terms.

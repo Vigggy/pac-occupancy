@@ -1,0 +1,16 @@
+{
+  "name": "pac-occupancy-scheduler",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": {
+    "crons": [
+      "3,18,33,48 * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  }
+}
