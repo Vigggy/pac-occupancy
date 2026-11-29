@@ -2,8 +2,7 @@ name: PAC occupancy
 
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
-      timezone: America/Toronto
+    - cron: '3-48/15 * * * *'
   workflow_dispatch:
     inputs:
       collect:

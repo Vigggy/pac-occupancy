@@ -29,6 +29,6 @@ Set the repository Actions variable `PAC_COLLECTION_ENABLED` to `true` to collec
 
 [calendar.json](calendar.json) contains verified fall 2026 regular-class dates and hours. Add confirmed opening hours for each new term using the [academic calendar](https://uwaterloo.ca/important-dates/undergraduate) and [PAC fitness centre hours](https://athletics.uwaterloo.ca/sports/2010/7/21/Facility_Hours.aspx). Add reading weeks, holidays, and special hours or closures to the exclusions. Chart cells remain blank outside configured terms.
 
-The workflow runs at minutes 07, 22, 37, and 52. Standard GitHub-hosted runners are free in public repositories. No laptop process is required. GitHub can delay or drop scheduled runs and can disable schedules in inactive public repositories.
+GitHub schedules the workflow every 15 minutes at minutes 03, 18, 33, and 48. The charts and calendar still use Waterloo local time. Standard GitHub-hosted runners are free in public repositories. No laptop process is required. GitHub can delay or drop scheduled runs and can disable schedules in inactive public repositories.
 
 Monthly files under `data/` contain the GitHub run ID, fetch time in UTC, optional source display time, area, headcount, and capacity. The portal shows a page-level time. Charts group fetch times in Waterloo local time because individual headcount timestamps are unavailable in the page. For an approved historical export, use the same column names with a unique synthetic run ID per timestamp and put rows in the matching Waterloo calendar month, then render the charts.
