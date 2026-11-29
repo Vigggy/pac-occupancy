@@ -1,0 +1,49 @@
+name: PAC occupancy
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+      timezone: America/Toronto
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: Collect one live snapshot (requires Waterloo's approval)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.event_name == 'workflow_dispatch' && !inputs.collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - run: python3 -m unittest -v
+
+  collect:
+    if: vars.PAC_COLLECTION_APPROVED == 'true' && (github.event_name == 'schedule' || inputs.collect)
+    concurrency:
+      group: pac-occupancy-writer
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - run: python3 tracker.py collect
+        env:
+          PAC_COLLECTION_APPROVED: ${{ vars.PAC_COLLECTION_APPROVED }}
+      - name: Publish observations and charts
+        run: |
+          git add -- data charts
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Record PAC occupancy"
+          git push
