@@ -202,6 +202,6 @@
 <rect x="258" y="697" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="346" y="697" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="434" y="697" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="522" y="697" width="84" height="23" rx="4" fill="#e8edf1"/>
+<g><title>Sat 23:00 · 38% full · 1 dates</title><rect x="522" y="697" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="712" text-anchor="middle" font-size="11" fill="#17252d">38% · 1</text></g>
 <rect x="610" y="697" width="84" height="23" rx="4" fill="#e8edf1"/>
 <text x="24" y="748" font-size="12">Median % full · number of dates | Lighter teal means quieter. Gray means no eligible reading.</text></g></svg>
