@@ -58,9 +58,9 @@ class TrackerTests(unittest.TestCase):
             self.assertEqual(sorted(p.name for p in data.iterdir()), ["2026-11.csv", "2026-12.csv"])
             self.assertEqual(len(list(tracker.read_rows(data))), 10)
 
-    def test_collection_is_blocked_without_approval(self):
+    def test_collection_stays_off_until_enabled(self):
         with (
-            patch.dict("os.environ", {"PAC_COLLECTION_APPROVED": "false"}),
+            patch.dict("os.environ", {"PAC_COLLECTION_ENABLED": "false"}),
             patch("sys.argv", ["tracker.py", "collect"]),
             patch.object(tracker, "fetch_page") as fetch,
             patch("sys.stderr"),
@@ -82,7 +82,7 @@ class TrackerTests(unittest.TestCase):
             with (
                 patch.object(tracker, "ROOT", root),
                 patch("sys.argv", ["tracker.py", "collect"]),
-                patch.dict("os.environ", {"PAC_COLLECTION_APPROVED": "true", "GITHUB_RUN_ID": "11"}),
+                patch.dict("os.environ", {"PAC_COLLECTION_ENABLED": "true", "GITHUB_RUN_ID": "11"}),
                 patch.object(tracker, "fetch_page", side_effect=[URLError("offline"), "<html></html>"]),
             ):
                 for expected_error in (URLError, ValueError):

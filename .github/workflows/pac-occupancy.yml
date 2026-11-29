@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       collect:
-        description: Collect one live snapshot (requires Waterloo's approval)
+        description: Collect one live snapshot
         type: boolean
         default: false
 
@@ -24,7 +24,7 @@ jobs:
       - run: python3 -m unittest -v
 
   collect:
-    if: vars.PAC_COLLECTION_APPROVED == 'true' && (github.event_name == 'schedule' || inputs.collect)
+    if: vars.PAC_COLLECTION_ENABLED == 'true' && (github.event_name == 'schedule' || inputs.collect)
     concurrency:
       group: pac-occupancy-writer
       cancel-in-progress: false
@@ -38,7 +38,7 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
       - run: python3 tracker.py collect
         env:
-          PAC_COLLECTION_APPROVED: ${{ vars.PAC_COLLECTION_APPROVED }}
+          PAC_COLLECTION_ENABLED: ${{ vars.PAC_COLLECTION_ENABLED }}
       - name: Publish observations and charts
         run: |
           git add -- data charts

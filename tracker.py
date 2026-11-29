@@ -233,8 +233,8 @@ def main():
     data_dir = ROOT / "data"
     schedule = load_schedule(ROOT / "calendar.json")
     if args.command == "collect":
-        if os.getenv("PAC_COLLECTION_APPROVED") != "true":
-            parser.error("Live collection requires Waterloo's approval and PAC_COLLECTION_APPROVED=true.")
+        if os.getenv("PAC_COLLECTION_ENABLED") != "true":
+            parser.error("Live collection requires PAC_COLLECTION_ENABLED=true.")
         run_id = os.environ["GITHUB_RUN_ID"]
         if any(row["run_id"] == run_id for row in read_rows(data_dir)):
             print(f"Run {run_id} was already recorded.")
