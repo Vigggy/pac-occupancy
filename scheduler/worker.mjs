@@ -19,7 +19,7 @@ export default {
           "X-GitHub-Api-Version": "2026-03-10",
         },
         body: JSON.stringify({ ref: "main", inputs: { collect: "true" } }),
-        redirect: "error",
+        redirect: "manual",
         signal: AbortSignal.timeout(15_000),
       }).catch(() => {
         throw new Error("Unable to reach the GitHub dispatch endpoint");

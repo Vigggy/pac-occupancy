@@ -15,7 +15,7 @@ test("a tick dispatches live collection and logs the GitHub run ID", async (t) =
     assert.equal(options.method, "POST");
     assert.equal(options.headers.Authorization, "Bearer mock-secret");
     assert.equal(options.headers["X-GitHub-Api-Version"], "2026-03-10");
-    assert.equal(options.redirect, "error");
+    assert.equal(options.redirect, "manual");
     assert.deepEqual(JSON.parse(options.body), { ref: "main", inputs: { collect: "true" } });
     return Response.json({ workflow_run_id: 123 });
   });
@@ -27,7 +27,7 @@ test("a tick dispatches live collection and logs the GitHub run ID", async (t) =
   assert.deepEqual(log.mock.calls[0].arguments, [{ event: "pac_dispatch", scheduled_at, run_id: 123 }]);
 });
 
-for (const status of [401, 403, 429, 500]) {
+for (const status of [302, 401, 403, 429, 500]) {
   test(`HTTP ${status} fails the tick without retrying or logging the response body`, async (t) => {
     const fetch = t.mock.method(globalThis, "fetch", async () => new Response("mock-secret", { status }));
     const log = t.mock.method(console, "error", () => {});
