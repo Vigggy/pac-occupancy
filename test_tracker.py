@@ -121,6 +121,41 @@ class TrackerTests(unittest.TestCase):
             ElementTree.parse(chart)
             self.assertIn("50% full · 2 dates", chart.read_text(encoding="utf-8"))
 
+    def test_long_flat_feed_excludes_repeats_and_resumes_on_change(self):
+        start = datetime(2026, 11, 30, 5, 30, tzinfo=tracker.TORONTO)
+        snapshots = [
+            row(start + timedelta(minutes=15 * index), 20, area)
+            for index in range(10)
+            for area in tracker.AREAS
+        ]
+        recovered_at = start + timedelta(minutes=150)
+        snapshots += [row(recovered_at, 21 if index == 0 else 20, area)
+                      for index, area in enumerate(tracker.AREAS)]
+        cells, _ = tracker.summarize(snapshots, self.schedule)
+        free_weights = next(iter(tracker.AREAS))
+        self.assertNotIn((free_weights, 0, 6), cells)
+        self.assertNotIn((free_weights, 0, 7), cells)
+        self.assertEqual(cells[free_weights, 0, 8], [0.21])
+
+    def test_short_repeats_and_gaps_keep_readings(self):
+        monday = datetime(2026, 11, 30, 6, 45, tzinfo=tracker.TORONTO)
+        snapshots = [row(monday + timedelta(minutes=offset), 20, area)
+                     for offset in (0, 15, 90, 120) for area in tracker.AREAS]
+        cells, _ = tracker.summarize(snapshots, self.schedule)
+        free_weights = next(iter(tracker.AREAS))
+        for hour in (6, 7, 8):
+            self.assertEqual(cells[free_weights, 0, hour], [0.2])
+
+    def test_utc_capture_times_use_waterloo_day_and_hour(self):
+        rows = [
+            row(datetime(2026, 11, 30, 4, 15, tzinfo=timezone.utc), 20),
+            row(datetime(2026, 11, 30, 5, 15, tzinfo=timezone.utc), 40),
+            row(datetime(2026, 11, 30, 5, 45, tzinfo=timezone.utc), 60),
+        ]
+        cells, _ = tracker.summarize(rows, self.schedule)
+        free_weights = next(iter(tracker.AREAS))
+        self.assertEqual(dict(cells), {(free_weights, 6, 23): [0.2], (free_weights, 0, 0): [0.4]})
+
     def test_four_complete_weeks_remove_preliminary_label(self):
         start = datetime(2026, 11, 2, 12, tzinfo=tracker.TORONTO)
         rows = [row(start + timedelta(days=offset)) for offset in range(28)]

@@ -6,7 +6,7 @@ The [Actions tab](https://github.com/Vigggy/pac-occupancy/actions) shows collect
 
 ## Typical occupancy by day and hour
 
-Each cell shows median percent full and the number of dates sampled, in Waterloo local time. A date contributes one reading per hour, using the median of the successful snapshots in that hour. Gray cells have no eligible readings. Four full weeks with at least one observation on each day are required to remove the preliminary label.
+Each cell shows median percent full and the number of dates sampled, in Waterloo local time. A date contributes one reading per hour, using the median of the successful snapshots in that hour. Gray cells have no eligible readings. When all five areas return the same counts and capacities for at least two hours of regular polling, the heatmaps use only the first snapshot from that stretch. The CSV keeps every snapshot. Four full weeks with at least one observation on each day are required to remove the preliminary label.
 
 ![Free weights heatmap](charts/free-weights.svg)
 ![Cardio heatmap](charts/cardio.svg)
@@ -33,4 +33,4 @@ Set the repository Actions variable `PAC_COLLECTION_ENABLED` to `true` to collec
 
 Cloudflare schedules a dispatch at minutes 03, 18, 33, and 48 UTC. Standard GitHub-hosted runners are free in public repositories, and Cloudflare Workers Free covers this timer. The collection runs in the cloud. The charts and calendar use Waterloo local time.
 
-Monthly files under `data/` contain the GitHub run ID, fetch time in UTC, optional source display time, area, headcount, and capacity. The portal shows a page-level time. Charts group fetch times in Waterloo local time because individual headcount timestamps are unavailable in the page. For an approved historical export, use the same column names with a unique synthetic run ID per timestamp and put rows in the matching Waterloo calendar month, then render the charts.
+Monthly files under `data/` contain the GitHub run ID, fetch time in UTC, optional source display time, area, headcount, and capacity. The portal provides a page-level time that can advance while the headcounts stay flat. The charts use the hour when the tracker fetched the page, in Waterloo local time (EST or EDT). For an approved historical export, use the same column names with a unique synthetic run ID per timestamp and put rows in the matching Waterloo calendar month, then render the charts.

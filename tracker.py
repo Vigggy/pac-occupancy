@@ -17,6 +17,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 TORONTO = ZoneInfo("America/Toronto")
+FLAT_FEED_WINDOW = timedelta(hours=2)
+MAX_SNAPSHOT_GAP = timedelta(minutes=45)
 SOURCE = "https://warrior.uwaterloo.ca/FacilityOccupancy"
 AREAS = {
     "PAC - 1st Floor - Free Weights": "free-weights",
@@ -155,16 +157,43 @@ def is_regular_open(local, schedule):
     return False
 
 
+def chart_snapshots(rows):
+    snapshots = defaultdict(list)
+    for row in rows:
+        fetched_at = datetime.fromisoformat(row["fetched_at_utc"])
+        snapshots[fetched_at].append(row)
+
+    streak = []
+    previous_counts = None
+    for fetched_at, snapshot in sorted(snapshots.items()):
+        counts = sorted((row["area"], int(row["headcount"]), int(row["capacity"])) for row in snapshot)
+        if streak and (counts != previous_counts or fetched_at - streak[-1][0] > MAX_SNAPSHOT_GAP):
+            yield from keep_fresh_readings(streak)
+            streak = []
+        streak.append((fetched_at, snapshot))
+        previous_counts = counts
+    if streak:
+        yield from keep_fresh_readings(streak)
+
+
+def keep_fresh_readings(streak):
+    if streak[-1][0] - streak[0][0] >= FLAT_FEED_WINDOW:
+        yield streak[0]
+    else:
+        yield from streak
+
+
 def summarize(rows, schedule):
     by_date_hour = defaultdict(list)
     dates_by_week = defaultdict(set)
-    for row in rows:
-        local = datetime.fromisoformat(row["fetched_at_utc"]).astimezone(TORONTO)
+    for fetched_at, snapshot in chart_snapshots(rows):
+        local = fetched_at.astimezone(TORONTO)
         if not is_regular_open(local, schedule):
             continue
         day = local.date()
-        fraction = int(row["headcount"]) / int(row["capacity"])
-        by_date_hour[row["area"], day, local.hour].append(fraction)
+        for row in snapshot:
+            fraction = int(row["headcount"]) / int(row["capacity"])
+            by_date_hour[row["area"], day, local.hour].append(fraction)
         dates_by_week[day - timedelta(days=day.weekday())].add(day)
 
     cells = defaultdict(list)
