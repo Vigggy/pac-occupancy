@@ -1,8 +1,6 @@
 name: PAC occupancy
 
 on:
-  schedule:
-    - cron: '3-48/15 * * * *'
   workflow_dispatch:
     inputs:
       collect:
@@ -23,7 +21,7 @@ jobs:
       - run: python3 -m unittest -v
 
   collect:
-    if: vars.PAC_COLLECTION_ENABLED == 'true' && (github.event_name == 'schedule' || inputs.collect)
+    if: vars.PAC_COLLECTION_ENABLED == 'true' && inputs.collect
     concurrency:
       group: pac-occupancy-writer
       cancel-in-progress: false
