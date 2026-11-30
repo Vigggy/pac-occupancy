@@ -3,6 +3,7 @@
 Day-of-week heatmaps for the University of Waterloo PAC Fitness Centre. The tracker uses aggregate counts from the [Waterloo occupancy portal](https://warrior.uwaterloo.ca/FacilityOccupancy).
 
 The [Actions tab](https://github.com/Vigggy/pac-occupancy/actions) shows collection status and run history.
+Each heatmap shows the latest successful snapshot in Waterloo time and flags when the portal keeps returning the same counts.
 
 ## Typical occupancy by day and hour
 

@@ -184,9 +184,13 @@ def keep_fresh_readings(streak):
 
 
 def summarize(rows, schedule):
+    return summarize_snapshots(chart_snapshots(rows), schedule)
+
+
+def summarize_snapshots(snapshots, schedule):
     by_date_hour = defaultdict(list)
     dates_by_week = defaultdict(set)
-    for fetched_at, snapshot in chart_snapshots(rows):
+    for fetched_at, snapshot in snapshots:
         local = fetched_at.astimezone(TORONTO)
         if not is_regular_open(local, schedule):
             continue
@@ -203,7 +207,7 @@ def summarize(rows, schedule):
     return cells, complete_weeks
 
 
-def render(area, cells, complete_weeks):
+def render(area, cells, complete_weeks, collection_status="No snapshots collected yet"):
     shades = ("#e3f4f0", "#b9e4db", "#78c8b7", "#287f71", "#154940")
     title = area.removeprefix("PAC - ")
     heading = f"{title} occupancy"
@@ -212,7 +216,7 @@ def render(area, cells, complete_weeks):
     else:
         status = f"{complete_weeks} full weeks observed"
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="774" viewBox="0 0 720 774"'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="796" viewBox="0 0 720 796"'
         ' role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(heading)}</title>',
         '<desc id="description">Weekly heatmap of median percent full by local hour. '
@@ -244,15 +248,25 @@ def render(area, cells, complete_weeks):
                 f'text-anchor="middle" font-size="11" fill="{ink}">{percent}% · {len(values)}</text></g>'
             )
     parts.append('<text x="24" y="748" font-size="12">Median % full · number of dates | '
-                 'Lighter teal means quieter. Gray means no eligible reading.</text></g></svg>')
+                 'Lighter teal means quieter. Gray means no eligible reading.</text>')
+    parts.append(f'<text x="24" y="772" font-size="13">{escape(collection_status)}</text></g></svg>')
     return "\n".join(parts) + "\n"
 
 
 def write_charts(rows, schedule, output_dir):
-    cells, weeks = summarize(rows, schedule)
+    rows = list(rows)
+    eligible = list(chart_snapshots(rows))
+    cells, weeks = summarize_snapshots(eligible, schedule)
+    collection_status = "No snapshots collected yet"
+    if eligible:
+        latest = max(datetime.fromisoformat(row["fetched_at_utc"]) for row in rows)
+        collection_status = f"Last snapshot {latest.astimezone(TORONTO):%Y-%m-%d %H:%M:%S %Z}"
+        if latest > eligible[-1][0]:
+            collection_status += " · Repeated counts excluded from heatmap"
     output_dir.mkdir(parents=True, exist_ok=True)
     for area, slug in AREAS.items():
-        (output_dir / f"{slug}.svg").write_text(render(area, cells, weeks), encoding="utf-8", newline="\n")
+        chart = render(area, cells, weeks, collection_status)
+        (output_dir / f"{slug}.svg").write_text(chart, encoding="utf-8", newline="\n")
 
 
 def main():

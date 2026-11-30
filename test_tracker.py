@@ -146,6 +146,27 @@ class TrackerTests(unittest.TestCase):
         for hour in (6, 7, 8):
             self.assertEqual(cells[free_weights, 0, hour], [0.2])
 
+    def test_charts_show_collection_through_flat_feed_and_recovery(self):
+        start = datetime(2026, 11, 30, 6, tzinfo=tracker.TORONTO)
+        snapshots = [row(start + timedelta(minutes=15 * index), 20, area)
+                     for index in range(9) for area in tracker.AREAS]
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            chart = output / "free-weights.svg"
+            tracker.write_charts(iter(snapshots), self.schedule, output)
+            contents = chart.read_text(encoding="utf-8")
+            self.assertIn("Last snapshot 2026-11-30 08:00:00 EST", contents)
+            self.assertIn("Repeated counts excluded from heatmap", contents)
+            self.assertNotIn("Mon 07:00 ·", contents)
+
+            recovered_at = start + timedelta(hours=2, minutes=15)
+            snapshots.extend(row(recovered_at, 21, area) for area in tracker.AREAS)
+            tracker.write_charts(iter(snapshots), self.schedule, output)
+            contents = chart.read_text(encoding="utf-8")
+            self.assertIn("Last snapshot 2026-11-30 08:15:00 EST", contents)
+            self.assertIn("Mon 08:00 · 21% full", contents)
+            self.assertNotIn("Repeated counts excluded from heatmap", contents)
+
     def test_utc_capture_times_use_waterloo_day_and_hour(self):
         rows = [
             row(datetime(2026, 11, 30, 4, 15, tzinfo=timezone.utc), 20),
