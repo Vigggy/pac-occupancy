@@ -137,14 +137,18 @@ class TrackerTests(unittest.TestCase):
         self.assertNotIn((free_weights, 0, 7), cells)
         self.assertEqual(cells[free_weights, 0, 8], [0.21])
 
-    def test_short_repeats_and_gaps_keep_readings(self):
+    def test_unchanged_snapshot_cannot_fill_another_hour_even_after_a_gap(self):
         monday = datetime(2026, 11, 30, 6, 45, tzinfo=tracker.TORONTO)
         snapshots = [row(monday + timedelta(minutes=offset), 20, area)
-                     for offset in (0, 15, 90, 120) for area in tracker.AREAS]
+                     for offset in (0, 15, 30, 90) for area in tracker.AREAS]
+        snapshots.extend(row(monday + timedelta(minutes=120), 21, area) for area in tracker.AREAS)
+        snapshots.extend(row(monday + timedelta(minutes=150), 20, area) for area in tracker.AREAS)
         cells, _ = tracker.summarize(snapshots, self.schedule)
         free_weights = next(iter(tracker.AREAS))
-        for hour in (6, 7, 8):
-            self.assertEqual(cells[free_weights, 0, hour], [0.2])
+        self.assertEqual(cells[free_weights, 0, 6], [0.2])
+        self.assertNotIn((free_weights, 0, 7), cells)
+        self.assertEqual(cells[free_weights, 0, 8], [0.21])
+        self.assertEqual(cells[free_weights, 0, 9], [0.2])
 
     def test_charts_show_collection_through_flat_feed_and_recovery(self):
         start = datetime(2026, 11, 30, 6, tzinfo=tracker.TORONTO)
@@ -179,7 +183,7 @@ class TrackerTests(unittest.TestCase):
 
     def test_four_complete_weeks_remove_preliminary_label(self):
         start = datetime(2026, 11, 2, 12, tzinfo=tracker.TORONTO)
-        rows = [row(start + timedelta(days=offset)) for offset in range(28)]
+        rows = [row(start + timedelta(days=offset), offset % 2) for offset in range(28)]
         cells, weeks = tracker.summarize(rows, self.schedule)
         self.assertEqual(weeks, 4)
         self.assertNotIn("Preliminary", tracker.render(next(iter(tracker.AREAS)), cells, weeks))

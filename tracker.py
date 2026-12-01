@@ -17,8 +17,6 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 TORONTO = ZoneInfo("America/Toronto")
-FLAT_FEED_WINDOW = timedelta(hours=2)
-MAX_SNAPSHOT_GAP = timedelta(minutes=45)
 SOURCE = "https://warrior.uwaterloo.ca/FacilityOccupancy"
 AREAS = {
     "PAC - 1st Floor - Free Weights": "free-weights",
@@ -158,29 +156,18 @@ def is_regular_open(local, schedule):
 
 
 def chart_snapshots(rows):
+    """Yield the first snapshot and each subsequent change in the displayed counts."""
     snapshots = defaultdict(list)
     for row in rows:
         fetched_at = datetime.fromisoformat(row["fetched_at_utc"])
         snapshots[fetched_at].append(row)
 
-    streak = []
     previous_counts = None
     for fetched_at, snapshot in sorted(snapshots.items()):
         counts = sorted((row["area"], int(row["headcount"]), int(row["capacity"])) for row in snapshot)
-        if streak and (counts != previous_counts or fetched_at - streak[-1][0] > MAX_SNAPSHOT_GAP):
-            yield from keep_fresh_readings(streak)
-            streak = []
-        streak.append((fetched_at, snapshot))
-        previous_counts = counts
-    if streak:
-        yield from keep_fresh_readings(streak)
-
-
-def keep_fresh_readings(streak):
-    if streak[-1][0] - streak[0][0] >= FLAT_FEED_WINDOW:
-        yield streak[0]
-    else:
-        yield from streak
+        if counts != previous_counts:
+            yield fetched_at, snapshot
+            previous_counts = counts
 
 
 def summarize(rows, schedule):
@@ -221,7 +208,7 @@ def render(area, cells, complete_weeks, collection_status="No snapshots collecte
         f'<title id="title">{escape(heading)}</title>',
         '<desc id="description">Weekly heatmap of median percent full by local hour. '
         'Each value includes its number of observed dates. Blank cells have no eligible observations.</desc>',
-        '<rect width="720" height="774" rx="16" fill="#f8fafc"/>',
+        '<rect width="720" height="796" rx="16" fill="#f8fafc"/>',
         '<g font-family="system-ui, sans-serif" fill="#17252d">',
         f'<text x="24" y="35" font-size="23" font-weight="700">{escape(heading)}</text>',
         f'<text x="24" y="59" font-size="13">{status} · Waterloo local time</text>',

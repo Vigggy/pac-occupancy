@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="796" viewBox="0 0 720 796" role="img" aria-labelledby="title description">
 <title id="title">2nd Floor - Cardio occupancy</title>
 <desc id="description">Weekly heatmap of median percent full by local hour. Each value includes its number of observed dates. Blank cells have no eligible observations.</desc>
-<rect width="720" height="774" rx="16" fill="#f8fafc"/>
+<rect width="720" height="796" rx="16" fill="#f8fafc"/>
 <g font-family="system-ui, sans-serif" fill="#17252d">
 <text x="24" y="35" font-size="23" font-weight="700">2nd Floor - Cardio occupancy</text>
 <text x="24" y="59" font-size="13">Preliminary · 0 of 4 full weeks observed · Waterloo local time</text>
@@ -102,7 +102,7 @@
 <rect x="610" y="359" width="84" height="23" rx="4" fill="#e8edf1"/>
 <text x="66" y="401" text-anchor="end" font-size="12">11:00</text>
 <rect x="82" y="385" width="84" height="23" rx="4" fill="#e8edf1"/>
-<g><title>Tue 11:00 · 20% full · 1 dates</title><rect x="170" y="385" width="84" height="23" rx="4" fill="#b9e4db"/><text x="212" y="400" text-anchor="middle" font-size="11" fill="#17252d">20% · 1</text></g>
+<rect x="170" y="385" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="258" y="385" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="346" y="385" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="434" y="385" width="84" height="23" rx="4" fill="#e8edf1"/>
@@ -118,7 +118,7 @@
 <rect x="610" y="411" width="84" height="23" rx="4" fill="#e8edf1"/>
 <text x="66" y="453" text-anchor="end" font-size="12">13:00</text>
 <rect x="82" y="437" width="84" height="23" rx="4" fill="#e8edf1"/>
-<g><title>Tue 13:00 · 18% full · 1 dates</title><rect x="170" y="437" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="212" y="452" text-anchor="middle" font-size="11" fill="#17252d">18% · 1</text></g>
+<rect x="170" y="437" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="258" y="437" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="346" y="437" width="84" height="23" rx="4" fill="#e8edf1"/>
 <rect x="434" y="437" width="84" height="23" rx="4" fill="#e8edf1"/>
@@ -205,4 +205,4 @@
 <g><title>Sat 23:00 · 18% full · 1 dates</title><rect x="522" y="697" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="564" y="712" text-anchor="middle" font-size="11" fill="#17252d">18% · 1</text></g>
 <g><title>Sun 23:00 · 6% full · 1 dates</title><rect x="610" y="697" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="652" y="712" text-anchor="middle" font-size="11" fill="#17252d">6% · 1</text></g>
 <text x="24" y="748" font-size="12">Median % full · number of dates | Lighter teal means quieter. Gray means no eligible reading.</text>
-<text x="24" y="772" font-size="13">Last snapshot 2026-12-01 13:33:56 EST</text></g></svg>
+<text x="24" y="772" font-size="13">Last snapshot 2026-12-01 13:33:56 EST · Repeated counts excluded from heatmap</text></g></svg>
