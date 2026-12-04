@@ -121,7 +121,7 @@ class TrackerTests(unittest.TestCase):
             ElementTree.parse(chart)
             self.assertIn("50% full · 2 dates", chart.read_text(encoding="utf-8"))
 
-    def test_long_flat_feed_excludes_repeats_and_resumes_on_change(self):
+    def test_repeated_counts_fill_open_hours_and_skip_closed_hours(self):
         start = datetime(2026, 11, 30, 5, 30, tzinfo=tracker.TORONTO)
         snapshots = [
             row(start + timedelta(minutes=15 * index), 20, area)
@@ -133,21 +133,22 @@ class TrackerTests(unittest.TestCase):
                       for index, area in enumerate(tracker.AREAS)]
         cells, _ = tracker.summarize(snapshots, self.schedule)
         free_weights = next(iter(tracker.AREAS))
-        self.assertNotIn((free_weights, 0, 6), cells)
-        self.assertNotIn((free_weights, 0, 7), cells)
+        self.assertNotIn((free_weights, 0, 5), cells)
+        self.assertEqual(cells[free_weights, 0, 6], [0.2])
+        self.assertEqual(cells[free_weights, 0, 7], [0.2])
         self.assertEqual(cells[free_weights, 0, 8], [0.21])
 
-    def test_unchanged_snapshot_cannot_fill_another_hour_even_after_a_gap(self):
+    def test_a_gap_with_no_open_hour_polls_stays_blank(self):
         monday = datetime(2026, 11, 30, 6, 45, tzinfo=tracker.TORONTO)
         snapshots = [row(monday + timedelta(minutes=offset), 20, area)
-                     for offset in (0, 15, 30, 90) for area in tracker.AREAS]
+                     for offset in (0, 90) for area in tracker.AREAS]
         snapshots.extend(row(monday + timedelta(minutes=120), 21, area) for area in tracker.AREAS)
         snapshots.extend(row(monday + timedelta(minutes=150), 20, area) for area in tracker.AREAS)
         cells, _ = tracker.summarize(snapshots, self.schedule)
         free_weights = next(iter(tracker.AREAS))
         self.assertEqual(cells[free_weights, 0, 6], [0.2])
         self.assertNotIn((free_weights, 0, 7), cells)
-        self.assertEqual(cells[free_weights, 0, 8], [0.21])
+        self.assertAlmostEqual(cells[free_weights, 0, 8][0], 0.205)
         self.assertEqual(cells[free_weights, 0, 9], [0.2])
 
     def test_charts_show_collection_through_flat_feed_and_recovery(self):
@@ -160,16 +161,16 @@ class TrackerTests(unittest.TestCase):
             tracker.write_charts(iter(snapshots), self.schedule, output)
             contents = chart.read_text(encoding="utf-8")
             self.assertIn("Last snapshot 2026-11-30 08:00:00 EST", contents)
-            self.assertIn("Repeated counts excluded from heatmap", contents)
-            self.assertNotIn("Mon 07:00 ·", contents)
+            self.assertIn("Counts unchanged from previous poll", contents)
+            self.assertIn("Mon 07:00 · 20% full", contents)
 
             recovered_at = start + timedelta(hours=2, minutes=15)
             snapshots.extend(row(recovered_at, 21, area) for area in tracker.AREAS)
             tracker.write_charts(iter(snapshots), self.schedule, output)
             contents = chart.read_text(encoding="utf-8")
             self.assertIn("Last snapshot 2026-11-30 08:15:00 EST", contents)
-            self.assertIn("Mon 08:00 · 21% full", contents)
-            self.assertNotIn("Repeated counts excluded from heatmap", contents)
+            self.assertIn("Mon 08:00 · 20% full", contents)
+            self.assertNotIn("Counts unchanged from previous poll", contents)
 
     def test_utc_capture_times_use_waterloo_day_and_hour(self):
         rows = [

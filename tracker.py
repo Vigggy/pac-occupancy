@@ -155,23 +155,17 @@ def is_regular_open(local, schedule):
     return False
 
 
-def chart_snapshots(rows):
-    """Yield the first snapshot and each subsequent change in the displayed counts."""
+def group_snapshots(rows):
     snapshots = defaultdict(list)
     for row in rows:
         fetched_at = datetime.fromisoformat(row["fetched_at_utc"])
         snapshots[fetched_at].append(row)
 
-    previous_counts = None
-    for fetched_at, snapshot in sorted(snapshots.items()):
-        counts = sorted((row["area"], int(row["headcount"]), int(row["capacity"])) for row in snapshot)
-        if counts != previous_counts:
-            yield fetched_at, snapshot
-            previous_counts = counts
+    return sorted(snapshots.items())
 
 
 def summarize(rows, schedule):
-    return summarize_snapshots(chart_snapshots(rows), schedule)
+    return summarize_snapshots(group_snapshots(rows), schedule)
 
 
 def summarize_snapshots(snapshots, schedule):
@@ -235,21 +229,25 @@ def render(area, cells, complete_weeks, collection_status="No snapshots collecte
                 f'text-anchor="middle" font-size="11" fill="{ink}">{percent}% · {len(values)}</text></g>'
             )
     parts.append('<text x="24" y="748" font-size="12">Median % full · number of dates | '
-                 'Lighter teal means quieter. Gray means no eligible reading.</text>')
+                 'Lighter teal means quieter. Gray means closed or no eligible poll.</text>')
     parts.append(f'<text x="24" y="772" font-size="13">{escape(collection_status)}</text></g></svg>')
     return "\n".join(parts) + "\n"
 
 
 def write_charts(rows, schedule, output_dir):
-    rows = list(rows)
-    eligible = list(chart_snapshots(rows))
-    cells, weeks = summarize_snapshots(eligible, schedule)
+    snapshots = group_snapshots(rows)
+    cells, weeks = summarize_snapshots(snapshots, schedule)
     collection_status = "No snapshots collected yet"
-    if eligible:
-        latest = max(datetime.fromisoformat(row["fetched_at_utc"]) for row in rows)
+    if snapshots:
+        latest, _ = snapshots[-1]
         collection_status = f"Last snapshot {latest.astimezone(TORONTO):%Y-%m-%d %H:%M:%S %Z}"
-        if latest > eligible[-1][0]:
-            collection_status += " · Repeated counts excluded from heatmap"
+        if len(snapshots) > 1:
+            reported = [
+                {row["area"]: (row["headcount"], row["capacity"]) for row in snapshot}
+                for _, snapshot in snapshots[-2:]
+            ]
+            if reported[0] == reported[1]:
+                collection_status += " · Counts unchanged from previous poll"
     output_dir.mkdir(parents=True, exist_ok=True)
     for area, slug in AREAS.items():
         chart = render(area, cells, weeks, collection_status)
