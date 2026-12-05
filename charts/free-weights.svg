@@ -98,7 +98,7 @@
 <g><title>Wed 10:00 · 17% full · 1 dates</title><rect x="258" y="359" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="300" y="374" text-anchor="middle" font-size="11" fill="#17252d">17% · 1</text></g>
 <g><title>Thu 10:00 · 36% full · 1 dates</title><rect x="346" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="388" y="374" text-anchor="middle" font-size="11" fill="#17252d">36% · 1</text></g>
 <g><title>Fri 10:00 · 17% full · 1 dates</title><rect x="434" y="359" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="476" y="374" text-anchor="middle" font-size="11" fill="#17252d">17% · 1</text></g>
-<rect x="522" y="359" width="84" height="23" rx="4" fill="#e8edf1"/>
+<g><title>Sat 10:00 · 27% full · 1 dates</title><rect x="522" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="374" text-anchor="middle" font-size="11" fill="#17252d">27% · 1</text></g>
 <rect x="610" y="359" width="84" height="23" rx="4" fill="#e8edf1"/>
 <text x="66" y="401" text-anchor="end" font-size="12">11:00</text>
 <g><title>Mon 11:00 · 28% full · 1 dates</title><rect x="82" y="385" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="400" text-anchor="middle" font-size="11" fill="#17252d">28% · 1</text></g>
@@ -205,4 +205,4 @@
 <g><title>Sat 23:00 · 51% full · 1 dates</title><rect x="522" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="712" text-anchor="middle" font-size="11" fill="#17252d">51% · 1</text></g>
 <g><title>Sun 23:00 · 28% full · 1 dates</title><rect x="610" y="697" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="712" text-anchor="middle" font-size="11" fill="#17252d">28% · 1</text></g>
 <text x="24" y="748" font-size="12">Median % full · number of dates | Lighter teal means quieter. Gray means closed or no eligible poll.</text>
-<text x="24" y="772" font-size="13">Last snapshot 2026-12-05 09:48:55 EST</text></g></svg>
+<text x="24" y="772" font-size="13">Last snapshot 2026-12-05 10:03:55 EST · Counts unchanged from previous poll</text></g></svg>
