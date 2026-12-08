@@ -62,7 +62,7 @@
 <rect x="610" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
 <text x="66" y="271" text-anchor="end" font-size="12">06:00</text>
 <g><title>Mon 06:00 · 3% full · 2 dates</title><rect x="82" y="255" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="124" y="270" text-anchor="middle" font-size="11" fill="#17252d">3% · 2</text></g>
-<g><title>Tue 06:00 · 10% full · 1 dates</title><rect x="170" y="255" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="212" y="270" text-anchor="middle" font-size="11" fill="#17252d">10% · 1</text></g>
+<g><title>Tue 06:00 · 17% full · 2 dates</title><rect x="170" y="255" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="212" y="270" text-anchor="middle" font-size="11" fill="#17252d">17% · 2</text></g>
 <g><title>Wed 06:00 · 2% full · 1 dates</title><rect x="258" y="255" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="300" y="270" text-anchor="middle" font-size="11" fill="#17252d">2% · 1</text></g>
 <g><title>Thu 06:00 · 22% full · 1 dates</title><rect x="346" y="255" width="84" height="23" rx="4" fill="#b9e4db"/><text x="388" y="270" text-anchor="middle" font-size="11" fill="#17252d">22% · 1</text></g>
 <g><title>Fri 06:00 · 22% full · 1 dates</title><rect x="434" y="255" width="84" height="23" rx="4" fill="#b9e4db"/><text x="476" y="270" text-anchor="middle" font-size="11" fill="#17252d">22% · 1</text></g>
@@ -205,4 +205,4 @@
 <g><title>Sat 23:00 · 20% full · 2 dates</title><rect x="522" y="697" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="712" text-anchor="middle" font-size="11" fill="#17252d">20% · 2</text></g>
 <g><title>Sun 23:00 · 14% full · 2 dates</title><rect x="610" y="697" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="652" y="712" text-anchor="middle" font-size="11" fill="#17252d">14% · 2</text></g>
 <text x="24" y="748" font-size="12">Median % full · number of dates | Lighter teal means quieter. Gray means closed or no eligible poll.</text>
-<text x="24" y="772" font-size="13">Last snapshot 2026-12-08 05:48:57 EST · Counts unchanged from previous poll</text></g></svg>
+<text x="24" y="772" font-size="13">Last snapshot 2026-12-08 06:04:03 EST · Counts unchanged from previous poll</text></g></svg>
