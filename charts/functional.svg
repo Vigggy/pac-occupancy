@@ -181,7 +181,7 @@
 <g><title>Sat 20:00 · 50% full · 1 dates</title><rect x="522" y="619" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="634" text-anchor="middle" font-size="11" fill="#17252d">50% · 1</text></g>
 <g><title>Sun 20:00 · 40% full · 1 dates</title><rect x="610" y="619" width="84" height="23" rx="4" fill="#78c8b7"/><text x="652" y="634" text-anchor="middle" font-size="11" fill="#17252d">40% · 1</text></g>
 <text x="66" y="661" text-anchor="end" font-size="12">21:00</text>
-<g><title>Mon 21:00 · 64% full · 1 dates</title><rect x="82" y="645" width="84" height="23" rx="4" fill="#287f71"/><text x="124" y="660" text-anchor="middle" font-size="11" fill="#ffffff">64% · 1</text></g>
+<g><title>Mon 21:00 · 52% full · 2 dates</title><rect x="82" y="645" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="660" text-anchor="middle" font-size="11" fill="#17252d">52% · 2</text></g>
 <g><title>Tue 21:00 · 56% full · 1 dates</title><rect x="170" y="645" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="660" text-anchor="middle" font-size="11" fill="#17252d">56% · 1</text></g>
 <g><title>Wed 21:00 · 64% full · 1 dates</title><rect x="258" y="645" width="84" height="23" rx="4" fill="#287f71"/><text x="300" y="660" text-anchor="middle" font-size="11" fill="#ffffff">64% · 1</text></g>
 <g><title>Thu 21:00 · 60% full · 1 dates</title><rect x="346" y="645" width="84" height="23" rx="4" fill="#287f71"/><text x="388" y="660" text-anchor="middle" font-size="11" fill="#ffffff">60% · 1</text></g>
@@ -205,4 +205,4 @@
 <g><title>Sat 23:00 · 54% full · 2 dates</title><rect x="522" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="712" text-anchor="middle" font-size="11" fill="#17252d">54% · 2</text></g>
 <g><title>Sun 23:00 · 32% full · 2 dates</title><rect x="610" y="697" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="712" text-anchor="middle" font-size="11" fill="#17252d">32% · 2</text></g>
 <text x="24" y="748" font-size="12">Median % full · number of dates | Lighter teal means quieter. Gray means closed or no eligible poll.</text>
-<text x="24" y="772" font-size="13">Last snapshot 2026-12-07 20:49:02 EST · Counts unchanged from previous poll</text></g></svg>
+<text x="24" y="772" font-size="13">Last snapshot 2026-12-07 21:03:56 EST · Counts unchanged from previous poll</text></g></svg>
