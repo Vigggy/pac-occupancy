@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="796" viewBox="0 0 720 796" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1890" viewBox="0 0 720 1890" role="img" aria-labelledby="title description">
 <title id="title">1st Floor - Free Weights occupancy</title>
-<desc id="description">Weekly heatmap of median percent full by local hour. Each value includes its number of observed dates. Blank cells have no eligible observations.</desc>
-<rect width="720" height="796" rx="16" fill="#f8fafc"/>
+<desc id="description">Weekly heatmap of median percent full in 15-minute local time slots. Dashed cells include estimates. Each value includes its number of sampled dates.</desc>
+<rect width="720" height="1890" rx="16" fill="#f8fafc"/>
 <g font-family="system-ui, sans-serif" fill="#17252d">
 <text x="24" y="35" font-size="23" font-weight="700">1st Floor - Free Weights occupancy</text>
 <text x="24" y="59" font-size="13">Preliminary · 1 of 4 full weeks observed · Waterloo local time</text>
@@ -12,197 +12,773 @@
 <text x="476" y="88" font-size="13" font-weight="650" text-anchor="middle">Fri</text>
 <text x="564" y="88" font-size="13" font-weight="650" text-anchor="middle">Sat</text>
 <text x="652" y="88" font-size="13" font-weight="650" text-anchor="middle">Sun</text>
-<text x="66" y="115" text-anchor="end" font-size="12">00:00</text>
-<g><title>Mon 00:00 · 25% full · 1 dates</title><rect x="82" y="99" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="114" text-anchor="middle" font-size="11" fill="#17252d">25% · 1</text></g>
-<g><title>Tue 00:00 · 51% full · 2 dates</title><rect x="170" y="99" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="114" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Wed 00:00 · 41% full · 2 dates</title><rect x="258" y="99" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="114" text-anchor="middle" font-size="11" fill="#17252d">41% · 2</text></g>
-<g><title>Thu 00:00 · 56% full · 1 dates</title><rect x="346" y="99" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="114" text-anchor="middle" font-size="11" fill="#17252d">56% · 1</text></g>
-<g><title>Fri 00:00 · 40% full · 1 dates</title><rect x="434" y="99" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="114" text-anchor="middle" font-size="11" fill="#17252d">40% · 1</text></g>
-<g><title>Sat 00:00 · 48% full · 1 dates</title><rect x="522" y="99" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="114" text-anchor="middle" font-size="11" fill="#17252d">48% · 1</text></g>
-<g><title>Sun 00:00 · 35% full · 1 dates</title><rect x="610" y="99" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="114" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="141" text-anchor="end" font-size="12">01:00</text>
-<rect x="82" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="170" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="258" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="346" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="434" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="522" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="125" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="167" text-anchor="end" font-size="12">02:00</text>
-<rect x="82" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="170" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="258" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="346" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="434" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="522" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="151" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="193" text-anchor="end" font-size="12">03:00</text>
-<rect x="82" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="170" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="258" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="346" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="434" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="522" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="177" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="219" text-anchor="end" font-size="12">04:00</text>
-<rect x="82" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="170" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="258" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="346" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="434" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="522" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="203" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="245" text-anchor="end" font-size="12">05:00</text>
-<rect x="82" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="170" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="258" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="346" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="434" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="522" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="229" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="271" text-anchor="end" font-size="12">06:00</text>
-<g><title>Mon 06:00 · 14% full · 2 dates</title><rect x="82" y="255" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="124" y="270" text-anchor="middle" font-size="11" fill="#17252d">14% · 2</text></g>
-<g><title>Tue 06:00 · 30% full · 2 dates</title><rect x="170" y="255" width="84" height="23" rx="4" fill="#b9e4db"/><text x="212" y="270" text-anchor="middle" font-size="11" fill="#17252d">30% · 2</text></g>
-<g><title>Wed 06:00 · 12% full · 1 dates</title><rect x="258" y="255" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="300" y="270" text-anchor="middle" font-size="11" fill="#17252d">12% · 1</text></g>
-<g><title>Thu 06:00 · 56% full · 1 dates</title><rect x="346" y="255" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="270" text-anchor="middle" font-size="11" fill="#17252d">56% · 1</text></g>
-<g><title>Fri 06:00 · 40% full · 1 dates</title><rect x="434" y="255" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="270" text-anchor="middle" font-size="11" fill="#17252d">40% · 1</text></g>
-<rect x="522" y="255" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="255" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="297" text-anchor="end" font-size="12">07:00</text>
-<g><title>Mon 07:00 · 20% full · 2 dates</title><rect x="82" y="281" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="296" text-anchor="middle" font-size="11" fill="#17252d">20% · 2</text></g>
-<g><title>Tue 07:00 · 15% full · 2 dates</title><rect x="170" y="281" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="212" y="296" text-anchor="middle" font-size="11" fill="#17252d">15% · 2</text></g>
-<g><title>Wed 07:00 · 12% full · 1 dates</title><rect x="258" y="281" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="300" y="296" text-anchor="middle" font-size="11" fill="#17252d">12% · 1</text></g>
-<g><title>Thu 07:00 · 11% full · 1 dates</title><rect x="346" y="281" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="388" y="296" text-anchor="middle" font-size="11" fill="#17252d">11% · 1</text></g>
-<g><title>Fri 07:00 · 12% full · 1 dates</title><rect x="434" y="281" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="476" y="296" text-anchor="middle" font-size="11" fill="#17252d">12% · 1</text></g>
-<rect x="522" y="281" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="281" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="323" text-anchor="end" font-size="12">08:00</text>
-<g><title>Mon 08:00 · 22% full · 2 dates</title><rect x="82" y="307" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="322" text-anchor="middle" font-size="11" fill="#17252d">22% · 2</text></g>
-<g><title>Tue 08:00 · 15% full · 2 dates</title><rect x="170" y="307" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="212" y="322" text-anchor="middle" font-size="11" fill="#17252d">15% · 2</text></g>
-<g><title>Wed 08:00 · 20% full · 1 dates</title><rect x="258" y="307" width="84" height="23" rx="4" fill="#b9e4db"/><text x="300" y="322" text-anchor="middle" font-size="11" fill="#17252d">20% · 1</text></g>
-<g><title>Thu 08:00 · 23% full · 1 dates</title><rect x="346" y="307" width="84" height="23" rx="4" fill="#b9e4db"/><text x="388" y="322" text-anchor="middle" font-size="11" fill="#17252d">23% · 1</text></g>
-<g><title>Fri 08:00 · 13% full · 1 dates</title><rect x="434" y="307" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="476" y="322" text-anchor="middle" font-size="11" fill="#17252d">13% · 1</text></g>
-<rect x="522" y="307" width="84" height="23" rx="4" fill="#e8edf1"/>
-<rect x="610" y="307" width="84" height="23" rx="4" fill="#e8edf1"/>
-<text x="66" y="349" text-anchor="end" font-size="12">09:00</text>
-<g><title>Mon 09:00 · 24% full · 2 dates</title><rect x="82" y="333" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="348" text-anchor="middle" font-size="11" fill="#17252d">24% · 2</text></g>
-<g><title>Tue 09:00 · 15% full · 2 dates</title><rect x="170" y="333" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="212" y="348" text-anchor="middle" font-size="11" fill="#17252d">15% · 2</text></g>
-<g><title>Wed 09:00 · 19% full · 1 dates</title><rect x="258" y="333" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="300" y="348" text-anchor="middle" font-size="11" fill="#17252d">19% · 1</text></g>
-<g><title>Thu 09:00 · 36% full · 1 dates</title><rect x="346" y="333" width="84" height="23" rx="4" fill="#b9e4db"/><text x="388" y="348" text-anchor="middle" font-size="11" fill="#17252d">36% · 1</text></g>
-<g><title>Fri 09:00 · 19% full · 1 dates</title><rect x="434" y="333" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="476" y="348" text-anchor="middle" font-size="11" fill="#17252d">19% · 1</text></g>
-<g><title>Sat 09:00 · 0% full · 1 dates</title><rect x="522" y="333" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="564" y="348" text-anchor="middle" font-size="11" fill="#17252d">0% · 1</text></g>
-<g><title>Sun 09:00 · 35% full · 1 dates</title><rect x="610" y="333" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="348" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="375" text-anchor="end" font-size="12">10:00</text>
-<g><title>Mon 10:00 · 27% full · 2 dates</title><rect x="82" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="374" text-anchor="middle" font-size="11" fill="#17252d">27% · 2</text></g>
-<g><title>Tue 10:00 · 39% full · 2 dates</title><rect x="170" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="212" y="374" text-anchor="middle" font-size="11" fill="#17252d">39% · 2</text></g>
-<g><title>Wed 10:00 · 17% full · 1 dates</title><rect x="258" y="359" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="300" y="374" text-anchor="middle" font-size="11" fill="#17252d">17% · 1</text></g>
-<g><title>Thu 10:00 · 36% full · 1 dates</title><rect x="346" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="388" y="374" text-anchor="middle" font-size="11" fill="#17252d">36% · 1</text></g>
-<g><title>Fri 10:00 · 17% full · 1 dates</title><rect x="434" y="359" width="84" height="23" rx="4" fill="#e3f4f0"/><text x="476" y="374" text-anchor="middle" font-size="11" fill="#17252d">17% · 1</text></g>
-<g><title>Sat 10:00 · 27% full · 1 dates</title><rect x="522" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="374" text-anchor="middle" font-size="11" fill="#17252d">27% · 1</text></g>
-<g><title>Sun 10:00 · 35% full · 1 dates</title><rect x="610" y="359" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="374" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="401" text-anchor="end" font-size="12">11:00</text>
-<g><title>Mon 11:00 · 29% full · 2 dates</title><rect x="82" y="385" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="400" text-anchor="middle" font-size="11" fill="#17252d">29% · 2</text></g>
-<g><title>Tue 11:00 · 51% full · 2 dates</title><rect x="170" y="385" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="400" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Wed 11:00 · 53% full · 1 dates</title><rect x="258" y="385" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="400" text-anchor="middle" font-size="11" fill="#17252d">53% · 1</text></g>
-<g><title>Thu 11:00 · 47% full · 1 dates</title><rect x="346" y="385" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="400" text-anchor="middle" font-size="11" fill="#17252d">47% · 1</text></g>
-<g><title>Fri 11:00 · 47% full · 1 dates</title><rect x="434" y="385" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="400" text-anchor="middle" font-size="11" fill="#17252d">47% · 1</text></g>
-<g><title>Sat 11:00 · 29% full · 1 dates</title><rect x="522" y="385" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="400" text-anchor="middle" font-size="11" fill="#17252d">29% · 1</text></g>
-<g><title>Sun 11:00 · 27% full · 2 dates</title><rect x="610" y="385" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="400" text-anchor="middle" font-size="11" fill="#17252d">27% · 2</text></g>
-<text x="66" y="427" text-anchor="end" font-size="12">12:00</text>
-<g><title>Mon 12:00 · 33% full · 2 dates</title><rect x="82" y="411" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="426" text-anchor="middle" font-size="11" fill="#17252d">33% · 2</text></g>
-<g><title>Tue 12:00 · 65% full · 2 dates</title><rect x="170" y="411" width="84" height="23" rx="4" fill="#287f71"/><text x="212" y="426" text-anchor="middle" font-size="11" fill="#ffffff">65% · 2</text></g>
-<g><title>Wed 12:00 · 44% full · 1 dates</title><rect x="258" y="411" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="426" text-anchor="middle" font-size="11" fill="#17252d">44% · 1</text></g>
-<g><title>Thu 12:00 · 49% full · 1 dates</title><rect x="346" y="411" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="426" text-anchor="middle" font-size="11" fill="#17252d">49% · 1</text></g>
-<g><title>Fri 12:00 · 41% full · 1 dates</title><rect x="434" y="411" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="426" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 12:00 · 20% full · 1 dates</title><rect x="522" y="411" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="426" text-anchor="middle" font-size="11" fill="#17252d">20% · 1</text></g>
-<g><title>Sun 12:00 · 35% full · 1 dates</title><rect x="610" y="411" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="426" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="453" text-anchor="end" font-size="12">13:00</text>
-<g><title>Mon 13:00 · 37% full · 2 dates</title><rect x="82" y="437" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="452" text-anchor="middle" font-size="11" fill="#17252d">37% · 2</text></g>
-<g><title>Tue 13:00 · 59% full · 2 dates</title><rect x="170" y="437" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="452" text-anchor="middle" font-size="11" fill="#17252d">59% · 2</text></g>
-<g><title>Wed 13:00 · 44% full · 1 dates</title><rect x="258" y="437" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="452" text-anchor="middle" font-size="11" fill="#17252d">44% · 1</text></g>
-<g><title>Thu 13:00 · 47% full · 1 dates</title><rect x="346" y="437" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="452" text-anchor="middle" font-size="11" fill="#17252d">47% · 1</text></g>
-<g><title>Fri 13:00 · 32% full · 1 dates</title><rect x="434" y="437" width="84" height="23" rx="4" fill="#b9e4db"/><text x="476" y="452" text-anchor="middle" font-size="11" fill="#17252d">32% · 1</text></g>
-<g><title>Sat 13:00 · 29% full · 1 dates</title><rect x="522" y="437" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="452" text-anchor="middle" font-size="11" fill="#17252d">29% · 1</text></g>
-<g><title>Sun 13:00 · 35% full · 1 dates</title><rect x="610" y="437" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="452" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="479" text-anchor="end" font-size="12">14:00</text>
-<g><title>Mon 14:00 · 37% full · 2 dates</title><rect x="82" y="463" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="478" text-anchor="middle" font-size="11" fill="#17252d">37% · 2</text></g>
-<g><title>Tue 14:00 · 58% full · 2 dates</title><rect x="170" y="463" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="478" text-anchor="middle" font-size="11" fill="#17252d">58% · 2</text></g>
-<g><title>Wed 14:00 · 44% full · 1 dates</title><rect x="258" y="463" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="478" text-anchor="middle" font-size="11" fill="#17252d">44% · 1</text></g>
-<g><title>Thu 14:00 · 43% full · 1 dates</title><rect x="346" y="463" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="478" text-anchor="middle" font-size="11" fill="#17252d">43% · 1</text></g>
-<g><title>Fri 14:00 · 41% full · 1 dates</title><rect x="434" y="463" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="478" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 14:00 · 37% full · 1 dates</title><rect x="522" y="463" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="478" text-anchor="middle" font-size="11" fill="#17252d">37% · 1</text></g>
-<g><title>Sun 14:00 · 31% full · 2 dates</title><rect x="610" y="463" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="478" text-anchor="middle" font-size="11" fill="#17252d">31% · 2</text></g>
-<text x="66" y="505" text-anchor="end" font-size="12">15:00</text>
-<g><title>Mon 15:00 · 37% full · 2 dates</title><rect x="82" y="489" width="84" height="23" rx="4" fill="#b9e4db"/><text x="124" y="504" text-anchor="middle" font-size="11" fill="#17252d">37% · 2</text></g>
-<g><title>Tue 15:00 · 52% full · 2 dates</title><rect x="170" y="489" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="504" text-anchor="middle" font-size="11" fill="#17252d">52% · 2</text></g>
-<g><title>Wed 15:00 · 44% full · 1 dates</title><rect x="258" y="489" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="504" text-anchor="middle" font-size="11" fill="#17252d">44% · 1</text></g>
-<g><title>Thu 15:00 · 59% full · 1 dates</title><rect x="346" y="489" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="504" text-anchor="middle" font-size="11" fill="#17252d">59% · 1</text></g>
-<g><title>Fri 15:00 · 41% full · 1 dates</title><rect x="434" y="489" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="504" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 15:00 · 35% full · 1 dates</title><rect x="522" y="489" width="84" height="23" rx="4" fill="#b9e4db"/><text x="564" y="504" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<g><title>Sun 15:00 · 35% full · 1 dates</title><rect x="610" y="489" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="504" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="531" text-anchor="end" font-size="12">16:00</text>
-<g><title>Mon 16:00 · 51% full · 2 dates</title><rect x="82" y="515" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="530" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 16:00 · 47% full · 2 dates</title><rect x="170" y="515" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="530" text-anchor="middle" font-size="11" fill="#17252d">47% · 2</text></g>
-<g><title>Wed 16:00 · 53% full · 1 dates</title><rect x="258" y="515" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="530" text-anchor="middle" font-size="11" fill="#17252d">53% · 1</text></g>
-<g><title>Thu 16:00 · 45% full · 1 dates</title><rect x="346" y="515" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="530" text-anchor="middle" font-size="11" fill="#17252d">45% · 1</text></g>
-<g><title>Fri 16:00 · 41% full · 1 dates</title><rect x="434" y="515" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="530" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 16:00 · 40% full · 1 dates</title><rect x="522" y="515" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="530" text-anchor="middle" font-size="11" fill="#17252d">40% · 1</text></g>
-<g><title>Sun 16:00 · 35% full · 1 dates</title><rect x="610" y="515" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="530" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="557" text-anchor="end" font-size="12">17:00</text>
-<g><title>Mon 17:00 · 51% full · 2 dates</title><rect x="82" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="556" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 17:00 · 47% full · 2 dates</title><rect x="170" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="556" text-anchor="middle" font-size="11" fill="#17252d">47% · 2</text></g>
-<g><title>Wed 17:00 · 53% full · 1 dates</title><rect x="258" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="556" text-anchor="middle" font-size="11" fill="#17252d">53% · 1</text></g>
-<g><title>Thu 17:00 · 45% full · 1 dates</title><rect x="346" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="556" text-anchor="middle" font-size="11" fill="#17252d">45% · 1</text></g>
-<g><title>Fri 17:00 · 41% full · 1 dates</title><rect x="434" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="556" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 17:00 · 50% full · 1 dates</title><rect x="522" y="541" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="556" text-anchor="middle" font-size="11" fill="#17252d">50% · 1</text></g>
-<g><title>Sun 17:00 · 31% full · 2 dates</title><rect x="610" y="541" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="556" text-anchor="middle" font-size="11" fill="#17252d">31% · 2</text></g>
-<text x="66" y="583" text-anchor="end" font-size="12">18:00</text>
-<g><title>Mon 18:00 · 51% full · 2 dates</title><rect x="82" y="567" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="582" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 18:00 · 47% full · 2 dates</title><rect x="170" y="567" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="582" text-anchor="middle" font-size="11" fill="#17252d">47% · 2</text></g>
-<g><title>Wed 18:00 · 68% full · 1 dates</title><rect x="258" y="567" width="84" height="23" rx="4" fill="#287f71"/><text x="300" y="582" text-anchor="middle" font-size="11" fill="#ffffff">68% · 1</text></g>
-<g><title>Thu 18:00 · 93% full · 1 dates</title><rect x="346" y="567" width="84" height="23" rx="4" fill="#154940"/><text x="388" y="582" text-anchor="middle" font-size="11" fill="#ffffff">93% · 1</text></g>
-<g><title>Fri 18:00 · 41% full · 1 dates</title><rect x="434" y="567" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="582" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 18:00 · 51% full · 1 dates</title><rect x="522" y="567" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="582" text-anchor="middle" font-size="11" fill="#17252d">51% · 1</text></g>
-<g><title>Sun 18:00 · 35% full · 1 dates</title><rect x="610" y="567" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="582" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="609" text-anchor="end" font-size="12">19:00</text>
-<g><title>Mon 19:00 · 51% full · 2 dates</title><rect x="82" y="593" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="608" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 19:00 · 41% full · 2 dates</title><rect x="170" y="593" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="608" text-anchor="middle" font-size="11" fill="#17252d">41% · 2</text></g>
-<g><title>Wed 19:00 · 68% full · 1 dates</title><rect x="258" y="593" width="84" height="23" rx="4" fill="#287f71"/><text x="300" y="608" text-anchor="middle" font-size="11" fill="#ffffff">68% · 1</text></g>
-<g><title>Thu 19:00 · 93% full · 1 dates</title><rect x="346" y="593" width="84" height="23" rx="4" fill="#154940"/><text x="388" y="608" text-anchor="middle" font-size="11" fill="#ffffff">93% · 1</text></g>
-<g><title>Fri 19:00 · 41% full · 1 dates</title><rect x="434" y="593" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="608" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 19:00 · 48% full · 1 dates</title><rect x="522" y="593" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="608" text-anchor="middle" font-size="11" fill="#17252d">48% · 1</text></g>
-<g><title>Sun 19:00 · 35% full · 1 dates</title><rect x="610" y="593" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="608" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="635" text-anchor="end" font-size="12">20:00</text>
-<g><title>Mon 20:00 · 51% full · 2 dates</title><rect x="82" y="619" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="634" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 20:00 · 41% full · 2 dates</title><rect x="170" y="619" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="634" text-anchor="middle" font-size="11" fill="#17252d">41% · 2</text></g>
-<g><title>Wed 20:00 · 68% full · 1 dates</title><rect x="258" y="619" width="84" height="23" rx="4" fill="#287f71"/><text x="300" y="634" text-anchor="middle" font-size="11" fill="#ffffff">68% · 1</text></g>
-<g><title>Thu 20:00 · 93% full · 1 dates</title><rect x="346" y="619" width="84" height="23" rx="4" fill="#154940"/><text x="388" y="634" text-anchor="middle" font-size="11" fill="#ffffff">93% · 1</text></g>
-<g><title>Fri 20:00 · 41% full · 1 dates</title><rect x="434" y="619" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="634" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 20:00 · 44% full · 1 dates</title><rect x="522" y="619" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="634" text-anchor="middle" font-size="11" fill="#17252d">44% · 1</text></g>
-<g><title>Sun 20:00 · 35% full · 1 dates</title><rect x="610" y="619" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="634" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="661" text-anchor="end" font-size="12">21:00</text>
-<g><title>Mon 21:00 · 51% full · 2 dates</title><rect x="82" y="645" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="660" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 21:00 · 41% full · 2 dates</title><rect x="170" y="645" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="660" text-anchor="middle" font-size="11" fill="#17252d">41% · 2</text></g>
-<g><title>Wed 21:00 · 68% full · 1 dates</title><rect x="258" y="645" width="84" height="23" rx="4" fill="#287f71"/><text x="300" y="660" text-anchor="middle" font-size="11" fill="#ffffff">68% · 1</text></g>
-<g><title>Thu 21:00 · 60% full · 1 dates</title><rect x="346" y="645" width="84" height="23" rx="4" fill="#287f71"/><text x="388" y="660" text-anchor="middle" font-size="11" fill="#ffffff">60% · 1</text></g>
-<g><title>Fri 21:00 · 41% full · 1 dates</title><rect x="434" y="645" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="660" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 21:00 · 47% full · 1 dates</title><rect x="522" y="645" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="660" text-anchor="middle" font-size="11" fill="#17252d">47% · 1</text></g>
-<g><title>Sun 21:00 · 35% full · 1 dates</title><rect x="610" y="645" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="660" text-anchor="middle" font-size="11" fill="#17252d">35% · 1</text></g>
-<text x="66" y="687" text-anchor="end" font-size="12">22:00</text>
-<g><title>Mon 22:00 · 51% full · 2 dates</title><rect x="82" y="671" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="686" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 22:00 · 41% full · 2 dates</title><rect x="170" y="671" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="686" text-anchor="middle" font-size="11" fill="#17252d">41% · 2</text></g>
-<g><title>Wed 22:00 · 56% full · 1 dates</title><rect x="258" y="671" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="686" text-anchor="middle" font-size="11" fill="#17252d">56% · 1</text></g>
-<g><title>Thu 22:00 · 53% full · 1 dates</title><rect x="346" y="671" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="686" text-anchor="middle" font-size="11" fill="#17252d">53% · 1</text></g>
-<g><title>Fri 22:00 · 41% full · 1 dates</title><rect x="434" y="671" width="84" height="23" rx="4" fill="#78c8b7"/><text x="476" y="686" text-anchor="middle" font-size="11" fill="#17252d">41% · 1</text></g>
-<g><title>Sat 22:00 · 40% full · 1 dates</title><rect x="522" y="671" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="686" text-anchor="middle" font-size="11" fill="#17252d">40% · 1</text></g>
-<g><title>Sun 22:00 · 37% full · 1 dates</title><rect x="610" y="671" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="686" text-anchor="middle" font-size="11" fill="#17252d">37% · 1</text></g>
-<text x="66" y="713" text-anchor="end" font-size="12">23:00</text>
-<g><title>Mon 23:00 · 51% full · 2 dates</title><rect x="82" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="124" y="712" text-anchor="middle" font-size="11" fill="#17252d">51% · 2</text></g>
-<g><title>Tue 23:00 · 41% full · 2 dates</title><rect x="170" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="212" y="712" text-anchor="middle" font-size="11" fill="#17252d">41% · 2</text></g>
-<g><title>Wed 23:00 · 56% full · 1 dates</title><rect x="258" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="300" y="712" text-anchor="middle" font-size="11" fill="#17252d">56% · 1</text></g>
-<g><title>Thu 23:00 · 40% full · 1 dates</title><rect x="346" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="388" y="712" text-anchor="middle" font-size="11" fill="#17252d">40% · 1</text></g>
-<g><title>Fri 23:00 · 37% full · 1 dates</title><rect x="434" y="697" width="84" height="23" rx="4" fill="#b9e4db"/><text x="476" y="712" text-anchor="middle" font-size="11" fill="#17252d">37% · 1</text></g>
-<g><title>Sat 23:00 · 45% full · 2 dates</title><rect x="522" y="697" width="84" height="23" rx="4" fill="#78c8b7"/><text x="564" y="712" text-anchor="middle" font-size="11" fill="#17252d">45% · 2</text></g>
-<g><title>Sun 23:00 · 27% full · 2 dates</title><rect x="610" y="697" width="84" height="23" rx="4" fill="#b9e4db"/><text x="652" y="712" text-anchor="middle" font-size="11" fill="#17252d">27% · 2</text></g>
-<text x="24" y="748" font-size="12">Median % full · number of dates | Lighter teal means quieter. Gray means closed or no eligible poll.</text>
-<text x="24" y="772" font-size="13">Last snapshot 2026-12-09 15:18:56 EST · Counts unchanged from previous poll</text></g></svg>
+<text x="66" y="110" text-anchor="end" font-size="10" font-weight="650">00:00</text>
+<g><title>Mon 00:00 · 25% full · 1 date</title><rect x="82" y="99" width="84" height="15" rx="3" fill="#b9e4db"/><text x="124" y="110" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<g><title>Tue 00:00 · 51% full · 2 dates</title><rect x="170" y="99" width="84" height="15" rx="3" fill="#78c8b7"/><text x="212" y="110" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Wed 00:00 · 41% full · 2 dates</title><rect x="258" y="99" width="84" height="15" rx="3" fill="#78c8b7"/><text x="300" y="110" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Thu 00:00 · 56% full · 1 date</title><rect x="346" y="99" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="110" text-anchor="middle" font-size="10" fill="#17252d">56%</text></g>
+<g><title>Fri 00:00 · 40% full · 1 date</title><rect x="434" y="99" width="84" height="15" rx="3" fill="#78c8b7"/><text x="476" y="110" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Sat 00:00 · 48% full · 1 date</title><rect x="522" y="99" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="110" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Sun 00:00 · 35% full · 1 date</title><rect x="610" y="99" width="84" height="15" rx="3" fill="#b9e4db"/><text x="652" y="110" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<text x="66" y="128" text-anchor="end" font-size="10" font-weight="400">00:15</text>
+<g><title>Mon 00:15 · 25% full · 1 date</title><rect x="82" y="117" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<g><title>Tue 00:15 · 51% full · 2 dates</title><rect x="170" y="117" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 00:15 · 41% full · 2 dates</title><rect x="258" y="117" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 00:15 · 56% full · 1 date</title><rect x="346" y="117" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Fri 00:15 · 40% full · 1 date</title><rect x="434" y="117" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Sat 00:15 · 48% full · 1 date</title><rect x="522" y="117" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Sun 00:15 · 35% full · 1 date</title><rect x="610" y="117" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<text x="66" y="146" text-anchor="end" font-size="10" font-weight="400">00:30</text>
+<rect x="82" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="135" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="164" text-anchor="end" font-size="10" font-weight="400">00:45</text>
+<rect x="82" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="153" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="182" text-anchor="end" font-size="10" font-weight="650">01:00</text>
+<rect x="82" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="171" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="200" text-anchor="end" font-size="10" font-weight="400">01:15</text>
+<rect x="82" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="189" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="218" text-anchor="end" font-size="10" font-weight="400">01:30</text>
+<rect x="82" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="207" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="236" text-anchor="end" font-size="10" font-weight="400">01:45</text>
+<rect x="82" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="225" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="254" text-anchor="end" font-size="10" font-weight="650">02:00</text>
+<rect x="82" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="243" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="272" text-anchor="end" font-size="10" font-weight="400">02:15</text>
+<rect x="82" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="261" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="290" text-anchor="end" font-size="10" font-weight="400">02:30</text>
+<rect x="82" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="279" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="308" text-anchor="end" font-size="10" font-weight="400">02:45</text>
+<rect x="82" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="297" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="326" text-anchor="end" font-size="10" font-weight="650">03:00</text>
+<rect x="82" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="315" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="344" text-anchor="end" font-size="10" font-weight="400">03:15</text>
+<rect x="82" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="333" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="362" text-anchor="end" font-size="10" font-weight="400">03:30</text>
+<rect x="82" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="351" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="380" text-anchor="end" font-size="10" font-weight="400">03:45</text>
+<rect x="82" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="369" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="398" text-anchor="end" font-size="10" font-weight="650">04:00</text>
+<rect x="82" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="387" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="416" text-anchor="end" font-size="10" font-weight="400">04:15</text>
+<rect x="82" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="405" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="434" text-anchor="end" font-size="10" font-weight="400">04:30</text>
+<rect x="82" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="423" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="452" text-anchor="end" font-size="10" font-weight="400">04:45</text>
+<rect x="82" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="441" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="470" text-anchor="end" font-size="10" font-weight="650">05:00</text>
+<rect x="82" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="459" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="488" text-anchor="end" font-size="10" font-weight="400">05:15</text>
+<rect x="82" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="477" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="506" text-anchor="end" font-size="10" font-weight="400">05:30</text>
+<rect x="82" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="495" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="524" text-anchor="end" font-size="10" font-weight="400">05:45</text>
+<rect x="82" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="170" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="258" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="346" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="434" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="522" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="513" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="542" text-anchor="end" font-size="10" font-weight="650">06:00</text>
+<g><title>Mon 06:00 · 14% full · 2 dates</title><rect x="82" y="531" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="124" y="542" text-anchor="middle" font-size="10" fill="#17252d">14%</text></g>
+<g><title>Tue 06:00 · 30% full · 2 dates</title><rect x="170" y="531" width="84" height="15" rx="3" fill="#b9e4db"/><text x="212" y="542" text-anchor="middle" font-size="10" fill="#17252d">30%</text></g>
+<g><title>Wed 06:00 · 48% full · 1 date</title><rect x="258" y="531" width="84" height="15" rx="3" fill="#78c8b7"/><text x="300" y="542" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Thu 06:00 · 56% full · 1 date</title><rect x="346" y="531" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="542" text-anchor="middle" font-size="10" fill="#17252d">56%</text></g>
+<g><title>Fri 06:00 · 40% full · 1 date</title><rect x="434" y="531" width="84" height="15" rx="3" fill="#78c8b7"/><text x="476" y="542" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<rect x="522" y="531" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="531" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="560" text-anchor="end" font-size="10" font-weight="400">06:15</text>
+<g><title>Mon 06:15 · 16% full · 2 dates · 2 estimated</title><rect x="82" y="549" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="560" text-anchor="middle" font-size="10" fill="#17252d">16%</text></g>
+<g><title>Tue 06:15 · 28% full · 2 dates · 2 estimated</title><rect x="170" y="549" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="560" text-anchor="middle" font-size="10" fill="#17252d">28%</text></g>
+<g><title>Wed 06:15 · 12% full · 1 date</title><rect x="258" y="549" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="300" y="560" text-anchor="middle" font-size="10" fill="#17252d">12%</text></g>
+<g><title>Thu 06:15 · 41% full · 1 date · 1 estimated</title><rect x="346" y="549" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="560" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Fri 06:15 · 33% full · 1 date · 1 estimated</title><rect x="434" y="549" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="560" text-anchor="middle" font-size="10" fill="#17252d">33%</text></g>
+<rect x="522" y="549" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="549" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="578" text-anchor="end" font-size="10" font-weight="400">06:30</text>
+<g><title>Mon 06:30 · 18% full · 2 dates · 2 estimated</title><rect x="82" y="567" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="578" text-anchor="middle" font-size="10" fill="#17252d">18%</text></g>
+<g><title>Tue 06:30 · 25% full · 2 dates · 2 estimated</title><rect x="170" y="567" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="578" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<g><title>Wed 06:30 · 14% full · 1 date · 1 estimated</title><rect x="258" y="567" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="578" text-anchor="middle" font-size="10" fill="#17252d">14%</text></g>
+<g><title>Thu 06:30 · 26% full · 1 date · 1 estimated</title><rect x="346" y="567" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="578" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<g><title>Fri 06:30 · 26% full · 1 date · 1 estimated</title><rect x="434" y="567" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="578" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<rect x="522" y="567" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="567" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="596" text-anchor="end" font-size="10" font-weight="400">06:45</text>
+<g><title>Mon 06:45 · 20% full · 2 dates · 2 estimated</title><rect x="82" y="585" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="596" text-anchor="middle" font-size="10" fill="#17252d">20%</text></g>
+<g><title>Tue 06:45 · 23% full · 2 dates · 2 estimated</title><rect x="170" y="585" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="596" text-anchor="middle" font-size="10" fill="#17252d">23%</text></g>
+<g><title>Wed 06:45 · 17% full · 1 date · 1 estimated</title><rect x="258" y="585" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="596" text-anchor="middle" font-size="10" fill="#17252d">17%</text></g>
+<g><title>Thu 06:45 · 11% full · 1 date</title><rect x="346" y="585" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="388" y="596" text-anchor="middle" font-size="10" fill="#17252d">11%</text></g>
+<g><title>Fri 06:45 · 19% full · 1 date · 1 estimated</title><rect x="434" y="585" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="596" text-anchor="middle" font-size="10" fill="#17252d">19%</text></g>
+<rect x="522" y="585" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="585" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="614" text-anchor="end" font-size="10" font-weight="650">07:00</text>
+<g><title>Mon 07:00 · 21% full · 2 dates · 1 estimated</title><rect x="82" y="603" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="614" text-anchor="middle" font-size="10" fill="#17252d">21%</text></g>
+<g><title>Tue 07:00 · 20% full · 2 dates · 1 estimated</title><rect x="170" y="603" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="614" text-anchor="middle" font-size="10" fill="#17252d">20%</text></g>
+<g><title>Wed 07:00 · 20% full · 1 date · 1 estimated</title><rect x="258" y="603" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="614" text-anchor="middle" font-size="10" fill="#17252d">20%</text></g>
+<g><title>Thu 07:00 · 14% full · 1 date · 1 estimated</title><rect x="346" y="603" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="614" text-anchor="middle" font-size="10" fill="#17252d">14%</text></g>
+<g><title>Fri 07:00 · 12% full · 1 date</title><rect x="434" y="603" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="476" y="614" text-anchor="middle" font-size="10" fill="#17252d">12%</text></g>
+<rect x="522" y="603" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="603" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="632" text-anchor="end" font-size="10" font-weight="400">07:15</text>
+<g><title>Mon 07:15 · 23% full · 2 dates · 2 estimated</title><rect x="82" y="621" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="632" text-anchor="middle" font-size="10" fill="#17252d">23%</text></g>
+<g><title>Tue 07:15 · 22% full · 2 dates · 2 estimated</title><rect x="170" y="621" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="632" text-anchor="middle" font-size="10" fill="#17252d">22%</text></g>
+<g><title>Wed 07:15 · 22% full · 1 date · 1 estimated</title><rect x="258" y="621" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="632" text-anchor="middle" font-size="10" fill="#17252d">22%</text></g>
+<g><title>Thu 07:15 · 17% full · 1 date · 1 estimated</title><rect x="346" y="621" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="632" text-anchor="middle" font-size="10" fill="#17252d">17%</text></g>
+<g><title>Fri 07:15 · 12% full · 1 date · 1 estimated</title><rect x="434" y="621" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<rect x="522" y="621" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="621" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="650" text-anchor="end" font-size="10" font-weight="400">07:30</text>
+<g><title>Mon 07:30 · 24% full · 2 dates · 2 estimated</title><rect x="82" y="639" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="650" text-anchor="middle" font-size="10" fill="#17252d">24%</text></g>
+<g><title>Tue 07:30 · 25% full · 2 dates · 2 estimated</title><rect x="170" y="639" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="650" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<g><title>Wed 07:30 · 24% full · 1 date · 1 estimated</title><rect x="258" y="639" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="650" text-anchor="middle" font-size="10" fill="#17252d">24%</text></g>
+<g><title>Thu 07:30 · 21% full · 1 date · 1 estimated</title><rect x="346" y="639" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="650" text-anchor="middle" font-size="10" fill="#17252d">21%</text></g>
+<g><title>Fri 07:30 · 13% full · 1 date · 1 estimated</title><rect x="434" y="639" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="650" text-anchor="middle" font-size="10" fill="#17252d">13%</text></g>
+<rect x="522" y="639" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="639" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="668" text-anchor="end" font-size="10" font-weight="400">07:45</text>
+<g><title>Mon 07:45 · 26% full · 2 dates · 1 estimated</title><rect x="82" y="657" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="668" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<g><title>Tue 07:45 · 27% full · 2 dates · 2 estimated</title><rect x="170" y="657" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="668" text-anchor="middle" font-size="10" fill="#17252d">27%</text></g>
+<g><title>Wed 07:45 · 27% full · 1 date · 1 estimated</title><rect x="258" y="657" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="668" text-anchor="middle" font-size="10" fill="#17252d">27%</text></g>
+<g><title>Thu 07:45 · 24% full · 1 date</title><rect x="346" y="657" width="84" height="15" rx="3" fill="#b9e4db"/><text x="388" y="668" text-anchor="middle" font-size="10" fill="#17252d">24%</text></g>
+<g><title>Fri 07:45 · 13% full · 1 date · 1 estimated</title><rect x="434" y="657" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<rect x="522" y="657" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="657" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="686" text-anchor="end" font-size="10" font-weight="650">08:00</text>
+<g><title>Mon 08:00 · 25% full · 2 dates · 2 estimated</title><rect x="82" y="675" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="686" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<g><title>Tue 08:00 · 29% full · 2 dates · 2 estimated</title><rect x="170" y="675" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="686" text-anchor="middle" font-size="10" fill="#17252d">29%</text></g>
+<g><title>Wed 08:00 · 30% full · 1 date · 1 estimated</title><rect x="258" y="675" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="686" text-anchor="middle" font-size="10" fill="#17252d">30%</text></g>
+<g><title>Thu 08:00 · 23% full · 1 date · 1 estimated</title><rect x="346" y="675" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="686" text-anchor="middle" font-size="10" fill="#17252d">23%</text></g>
+<g><title>Fri 08:00 · 13% full · 1 date</title><rect x="434" y="675" width="84" height="15" rx="3" fill="#e3f4f0"/></g>
+<rect x="522" y="675" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="675" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="704" text-anchor="end" font-size="10" font-weight="400">08:15</text>
+<g><title>Mon 08:15 · 25% full · 2 dates · 2 estimated</title><rect x="82" y="693" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 08:15 · 31% full · 2 dates · 2 estimated</title><rect x="170" y="693" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="704" text-anchor="middle" font-size="10" fill="#17252d">31%</text></g>
+<g><title>Wed 08:15 · 32% full · 1 date</title><rect x="258" y="693" width="84" height="15" rx="3" fill="#b9e4db"/><text x="300" y="704" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<g><title>Thu 08:15 · 23% full · 1 date</title><rect x="346" y="693" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<g><title>Fri 08:15 · 15% full · 1 date · 1 estimated</title><rect x="434" y="693" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="704" text-anchor="middle" font-size="10" fill="#17252d">15%</text></g>
+<rect x="522" y="693" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="693" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="722" text-anchor="end" font-size="10" font-weight="400">08:30</text>
+<g><title>Mon 08:30 · 24% full · 2 dates · 1 estimated</title><rect x="82" y="711" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="722" text-anchor="middle" font-size="10" fill="#17252d">24%</text></g>
+<g><title>Tue 08:30 · 33% full · 2 dates · 2 estimated</title><rect x="170" y="711" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="722" text-anchor="middle" font-size="10" fill="#17252d">33%</text></g>
+<g><title>Wed 08:30 · 20% full · 1 date</title><rect x="258" y="711" width="84" height="15" rx="3" fill="#b9e4db"/><text x="300" y="722" text-anchor="middle" font-size="10" fill="#17252d">20%</text></g>
+<g><title>Thu 08:30 · 26% full · 1 date · 1 estimated</title><rect x="346" y="711" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="722" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<g><title>Fri 08:30 · 16% full · 1 date · 1 estimated</title><rect x="434" y="711" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="722" text-anchor="middle" font-size="10" fill="#17252d">16%</text></g>
+<rect x="522" y="711" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="711" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="740" text-anchor="end" font-size="10" font-weight="400">08:45</text>
+<g><title>Mon 08:45 · 26% full · 2 dates · 2 estimated</title><rect x="82" y="729" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="740" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<g><title>Tue 08:45 · 35% full · 2 dates · 2 estimated</title><rect x="170" y="729" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="740" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<g><title>Wed 08:45 · 19% full · 1 date · 1 estimated</title><rect x="258" y="729" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="740" text-anchor="middle" font-size="10" fill="#17252d">19%</text></g>
+<g><title>Thu 08:45 · 29% full · 1 date · 1 estimated</title><rect x="346" y="729" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="740" text-anchor="middle" font-size="10" fill="#17252d">29%</text></g>
+<g><title>Fri 08:45 · 17% full · 1 date · 1 estimated</title><rect x="434" y="729" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="740" text-anchor="middle" font-size="10" fill="#17252d">17%</text></g>
+<rect x="522" y="729" width="84" height="15" rx="3" fill="#e8edf1"/>
+<rect x="610" y="729" width="84" height="15" rx="3" fill="#e8edf1"/>
+<text x="66" y="758" text-anchor="end" font-size="10" font-weight="650">09:00</text>
+<g><title>Mon 09:00 · 28% full · 2 dates · 2 estimated</title><rect x="82" y="747" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="758" text-anchor="middle" font-size="10" fill="#17252d">28%</text></g>
+<g><title>Tue 09:00 · 38% full · 2 dates · 2 estimated</title><rect x="170" y="747" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="758" text-anchor="middle" font-size="10" fill="#17252d">38%</text></g>
+<g><title>Wed 09:00 · 19% full · 1 date · 1 estimated</title><rect x="258" y="747" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 09:00 · 33% full · 1 date · 1 estimated</title><rect x="346" y="747" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="758" text-anchor="middle" font-size="10" fill="#17252d">33%</text></g>
+<g><title>Fri 09:00 · 19% full · 1 date</title><rect x="434" y="747" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="476" y="758" text-anchor="middle" font-size="10" fill="#17252d">19%</text></g>
+<g><title>Sat 09:00 · 0% full · 1 date</title><rect x="522" y="747" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="564" y="758" text-anchor="middle" font-size="10" fill="#17252d">0%</text></g>
+<g><title>Sun 09:00 · 35% full · 1 date</title><rect x="610" y="747" width="84" height="15" rx="3" fill="#b9e4db"/><text x="652" y="758" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<text x="66" y="776" text-anchor="end" font-size="10" font-weight="400">09:15</text>
+<g><title>Mon 09:15 · 30% full · 2 dates · 2 estimated</title><rect x="82" y="765" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="776" text-anchor="middle" font-size="10" fill="#17252d">30%</text></g>
+<g><title>Tue 09:15 · 40% full · 2 dates · 2 estimated</title><rect x="170" y="765" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="776" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Wed 09:15 · 18% full · 1 date · 1 estimated</title><rect x="258" y="765" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="776" text-anchor="middle" font-size="10" fill="#17252d">18%</text></g>
+<g><title>Thu 09:15 · 36% full · 1 date</title><rect x="346" y="765" width="84" height="15" rx="3" fill="#b9e4db"/><text x="388" y="776" text-anchor="middle" font-size="10" fill="#17252d">36%</text></g>
+<g><title>Fri 09:15 · 18% full · 1 date · 1 estimated</title><rect x="434" y="765" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="776" text-anchor="middle" font-size="10" fill="#17252d">18%</text></g>
+<g><title>Sat 09:15 · 9% full · 1 date · 1 estimated</title><rect x="522" y="765" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="776" text-anchor="middle" font-size="10" fill="#17252d">9%</text></g>
+<g><title>Sun 09:15 · 35% full · 1 date · 1 estimated</title><rect x="610" y="765" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="794" text-anchor="end" font-size="10" font-weight="400">09:30</text>
+<g><title>Mon 09:30 · 32% full · 2 dates · 1 estimated</title><rect x="82" y="783" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="794" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<g><title>Tue 09:30 · 42% full · 2 dates · 2 estimated</title><rect x="170" y="783" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="794" text-anchor="middle" font-size="10" fill="#17252d">42%</text></g>
+<g><title>Wed 09:30 · 17% full · 1 date</title><rect x="258" y="783" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="300" y="794" text-anchor="middle" font-size="10" fill="#17252d">17%</text></g>
+<g><title>Thu 09:30 · 38% full · 1 date · 1 estimated</title><rect x="346" y="783" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="794" text-anchor="middle" font-size="10" fill="#17252d">38%</text></g>
+<g><title>Fri 09:30 · 18% full · 1 date · 1 estimated</title><rect x="434" y="783" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 09:30 · 18% full · 1 date · 1 estimated</title><rect x="522" y="783" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="794" text-anchor="middle" font-size="10" fill="#17252d">18%</text></g>
+<g><title>Sun 09:30 · 35% full · 1 date · 1 estimated</title><rect x="610" y="783" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="812" text-anchor="end" font-size="10" font-weight="400">09:45</text>
+<g><title>Mon 09:45 · 32% full · 2 dates · 2 estimated</title><rect x="82" y="801" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 09:45 · 44% full · 2 dates · 2 estimated</title><rect x="170" y="801" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="812" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Wed 09:45 · 25% full · 1 date · 1 estimated</title><rect x="258" y="801" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="812" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<g><title>Thu 09:45 · 40% full · 1 date · 1 estimated</title><rect x="346" y="801" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="812" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Fri 09:45 · 18% full · 1 date · 1 estimated</title><rect x="434" y="801" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 09:45 · 27% full · 1 date</title><rect x="522" y="801" width="84" height="15" rx="3" fill="#b9e4db"/><text x="564" y="812" text-anchor="middle" font-size="10" fill="#17252d">27%</text></g>
+<g><title>Sun 09:45 · 35% full · 1 date · 1 estimated</title><rect x="610" y="801" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="830" text-anchor="end" font-size="10" font-weight="650">10:00</text>
+<g><title>Mon 10:00 · 33% full · 2 dates · 2 estimated</title><rect x="82" y="819" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="830" text-anchor="middle" font-size="10" fill="#17252d">33%</text></g>
+<g><title>Tue 10:00 · 46% full · 2 dates · 2 estimated</title><rect x="170" y="819" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="830" text-anchor="middle" font-size="10" fill="#17252d">46%</text></g>
+<g><title>Wed 10:00 · 32% full · 1 date · 1 estimated</title><rect x="258" y="819" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="830" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<g><title>Thu 10:00 · 41% full · 1 date · 1 estimated</title><rect x="346" y="819" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="830" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Fri 10:00 · 18% full · 1 date · 1 estimated</title><rect x="434" y="819" width="84" height="15" rx="3" fill="#e3f4f0" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 10:00 · 29% full · 1 date · 1 estimated</title><rect x="522" y="819" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="830" text-anchor="middle" font-size="10" fill="#17252d">29%</text></g>
+<g><title>Sun 10:00 · 35% full · 1 date · 1 estimated</title><rect x="610" y="819" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="848" text-anchor="end" font-size="10" font-weight="400">10:15</text>
+<g><title>Mon 10:15 · 34% full · 2 dates · 2 estimated</title><rect x="82" y="837" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="848" text-anchor="middle" font-size="10" fill="#17252d">34%</text></g>
+<g><title>Tue 10:15 · 48% full · 2 dates · 1 estimated</title><rect x="170" y="837" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="848" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Wed 10:15 · 39% full · 1 date · 1 estimated</title><rect x="258" y="837" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="848" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<g><title>Thu 10:15 · 43% full · 1 date · 1 estimated</title><rect x="346" y="837" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="848" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Fri 10:15 · 17% full · 1 date</title><rect x="434" y="837" width="84" height="15" rx="3" fill="#e3f4f0"/><text x="476" y="848" text-anchor="middle" font-size="10" fill="#17252d">17%</text></g>
+<g><title>Sat 10:15 · 32% full · 1 date · 1 estimated</title><rect x="522" y="837" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="848" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<g><title>Sun 10:15 · 35% full · 1 date · 1 estimated</title><rect x="610" y="837" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="866" text-anchor="end" font-size="10" font-weight="400">10:30</text>
+<g><title>Mon 10:30 · 35% full · 2 dates · 2 estimated</title><rect x="82" y="855" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="866" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<g><title>Tue 10:30 · 50% full · 2 dates · 2 estimated</title><rect x="170" y="855" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="866" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Wed 10:30 · 46% full · 1 date · 1 estimated</title><rect x="258" y="855" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="866" text-anchor="middle" font-size="10" fill="#17252d">46%</text></g>
+<g><title>Thu 10:30 · 45% full · 1 date · 1 estimated</title><rect x="346" y="855" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="866" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Fri 10:30 · 27% full · 1 date · 1 estimated</title><rect x="434" y="855" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="866" text-anchor="middle" font-size="10" fill="#17252d">27%</text></g>
+<g><title>Sat 10:30 · 35% full · 1 date · 1 estimated</title><rect x="522" y="855" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="866" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<g><title>Sun 10:30 · 35% full · 1 date · 1 estimated</title><rect x="610" y="855" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="884" text-anchor="end" font-size="10" font-weight="400">10:45</text>
+<g><title>Mon 10:45 · 35% full · 2 dates · 2 estimated</title><rect x="82" y="873" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 10:45 · 52% full · 2 dates · 2 estimated</title><rect x="170" y="873" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="884" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Wed 10:45 · 53% full · 1 date</title><rect x="258" y="873" width="84" height="15" rx="3" fill="#78c8b7"/><text x="300" y="884" text-anchor="middle" font-size="10" fill="#17252d">53%</text></g>
+<g><title>Thu 10:45 · 47% full · 1 date</title><rect x="346" y="873" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="884" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Fri 10:45 · 37% full · 1 date · 1 estimated</title><rect x="434" y="873" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="884" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sat 10:45 · 37% full · 1 date</title><rect x="522" y="873" width="84" height="15" rx="3" fill="#b9e4db"/><text x="564" y="884" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sun 10:45 · 35% full · 1 date · 1 estimated</title><rect x="610" y="873" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="902" text-anchor="end" font-size="10" font-weight="650">11:00</text>
+<g><title>Mon 11:00 · 36% full · 2 dates · 2 estimated</title><rect x="82" y="891" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="902" text-anchor="middle" font-size="10" fill="#17252d">36%</text></g>
+<g><title>Tue 11:00 · 54% full · 2 dates · 1 estimated</title><rect x="170" y="891" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="902" text-anchor="middle" font-size="10" fill="#17252d">54%</text></g>
+<g><title>Wed 11:00 · 51% full · 1 date · 1 estimated</title><rect x="258" y="891" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="902" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Thu 11:00 · 47% full · 1 date · 1 estimated</title><rect x="346" y="891" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Fri 11:00 · 47% full · 1 date</title><rect x="434" y="891" width="84" height="15" rx="3" fill="#78c8b7"/><text x="476" y="902" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Sat 11:00 · 32% full · 1 date · 1 estimated</title><rect x="522" y="891" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="902" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<g><title>Sun 11:00 · 35% full · 1 date · 1 estimated</title><rect x="610" y="891" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="920" text-anchor="end" font-size="10" font-weight="400">11:15</text>
+<g><title>Mon 11:15 · 37% full · 2 dates · 1 estimated</title><rect x="82" y="909" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="920" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Tue 11:15 · 56% full · 2 dates · 2 estimated</title><rect x="170" y="909" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="920" text-anchor="middle" font-size="10" fill="#17252d">56%</text></g>
+<g><title>Wed 11:15 · 50% full · 1 date · 1 estimated</title><rect x="258" y="909" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="920" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Thu 11:15 · 48% full · 1 date · 1 estimated</title><rect x="346" y="909" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="920" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Fri 11:15 · 46% full · 1 date · 1 estimated</title><rect x="434" y="909" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="920" text-anchor="middle" font-size="10" fill="#17252d">46%</text></g>
+<g><title>Sat 11:15 · 26% full · 1 date · 1 estimated</title><rect x="522" y="909" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="920" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<g><title>Sun 11:15 · 28% full · 2 dates · 1 estimated</title><rect x="610" y="909" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="920" text-anchor="middle" font-size="10" fill="#17252d">28%</text></g>
+<text x="66" y="938" text-anchor="end" font-size="10" font-weight="400">11:30</text>
+<g><title>Mon 11:30 · 39% full · 2 dates · 2 estimated</title><rect x="82" y="927" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="938" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<g><title>Tue 11:30 · 58% full · 2 dates · 2 estimated</title><rect x="170" y="927" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="938" text-anchor="middle" font-size="10" fill="#17252d">58%</text></g>
+<g><title>Wed 11:30 · 48% full · 1 date · 1 estimated</title><rect x="258" y="927" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="938" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Thu 11:30 · 49% full · 1 date · 1 estimated</title><rect x="346" y="927" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="938" text-anchor="middle" font-size="10" fill="#17252d">49%</text></g>
+<g><title>Fri 11:30 · 46% full · 1 date · 1 estimated</title><rect x="434" y="927" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 11:30 · 20% full · 1 date</title><rect x="522" y="927" width="84" height="15" rx="3" fill="#b9e4db"/><text x="564" y="938" text-anchor="middle" font-size="10" fill="#17252d">20%</text></g>
+<g><title>Sun 11:30 · 35% full · 1 date · 1 estimated</title><rect x="610" y="927" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="938" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<text x="66" y="956" text-anchor="end" font-size="10" font-weight="400">11:45</text>
+<g><title>Mon 11:45 · 41% full · 2 dates · 2 estimated</title><rect x="82" y="945" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="956" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Tue 11:45 · 61% full · 2 dates · 2 estimated</title><rect x="170" y="945" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="212" y="956" text-anchor="middle" font-size="10" fill="#ffffff">61%</text></g>
+<g><title>Wed 11:45 · 46% full · 1 date · 1 estimated</title><rect x="258" y="945" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="956" text-anchor="middle" font-size="10" fill="#17252d">46%</text></g>
+<g><title>Thu 11:45 · 50% full · 1 date · 1 estimated</title><rect x="346" y="945" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="956" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Fri 11:45 · 45% full · 1 date</title><rect x="434" y="945" width="84" height="15" rx="3" fill="#78c8b7"/><text x="476" y="956" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Sat 11:45 · 22% full · 1 date · 1 estimated</title><rect x="522" y="945" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="956" text-anchor="middle" font-size="10" fill="#17252d">22%</text></g>
+<g><title>Sun 11:45 · 35% full · 1 date · 1 estimated</title><rect x="610" y="945" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="974" text-anchor="end" font-size="10" font-weight="650">12:00</text>
+<g><title>Mon 12:00 · 43% full · 2 dates · 2 estimated</title><rect x="82" y="963" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="974" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Tue 12:00 · 63% full · 2 dates · 1 estimated</title><rect x="170" y="963" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="212" y="974" text-anchor="middle" font-size="10" fill="#ffffff">63%</text></g>
+<g><title>Wed 12:00 · 44% full · 1 date</title><rect x="258" y="963" width="84" height="15" rx="3" fill="#78c8b7"/><text x="300" y="974" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Thu 12:00 · 50% full · 1 date · 1 estimated</title><rect x="346" y="963" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Fri 12:00 · 43% full · 1 date · 1 estimated</title><rect x="434" y="963" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="974" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Sat 12:00 · 24% full · 1 date · 1 estimated</title><rect x="522" y="963" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="974" text-anchor="middle" font-size="10" fill="#17252d">24%</text></g>
+<g><title>Sun 12:00 · 36% full · 1 date · 1 estimated</title><rect x="610" y="963" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="974" text-anchor="middle" font-size="10" fill="#17252d">36%</text></g>
+<text x="66" y="992" text-anchor="end" font-size="10" font-weight="400">12:15</text>
+<g><title>Mon 12:15 · 45% full · 2 dates · 2 estimated</title><rect x="82" y="981" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="992" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Tue 12:15 · 64% full · 2 dates · 1 estimated</title><rect x="170" y="981" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="212" y="992" text-anchor="middle" font-size="10" fill="#ffffff">64%</text></g>
+<g><title>Wed 12:15 · 45% full · 1 date · 1 estimated</title><rect x="258" y="981" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="992" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Thu 12:15 · 51% full · 1 date · 1 estimated</title><rect x="346" y="981" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="992" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Fri 12:15 · 40% full · 1 date · 1 estimated</title><rect x="434" y="981" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="992" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Sat 12:15 · 26% full · 1 date · 1 estimated</title><rect x="522" y="981" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="992" text-anchor="middle" font-size="10" fill="#17252d">26%</text></g>
+<g><title>Sun 12:15 · 36% full · 1 date · 1 estimated</title><rect x="610" y="981" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1010" text-anchor="end" font-size="10" font-weight="400">12:30</text>
+<g><title>Mon 12:30 · 47% full · 2 dates · 1 estimated</title><rect x="82" y="999" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="1010" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Tue 12:30 · 62% full · 2 dates · 2 estimated</title><rect x="170" y="999" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="212" y="1010" text-anchor="middle" font-size="10" fill="#ffffff">62%</text></g>
+<g><title>Wed 12:30 · 45% full · 1 date · 1 estimated</title><rect x="258" y="999" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 12:30 · 52% full · 1 date</title><rect x="346" y="999" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="1010" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Fri 12:30 · 37% full · 1 date</title><rect x="434" y="999" width="84" height="15" rx="3" fill="#b9e4db"/><text x="476" y="1010" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sat 12:30 · 29% full · 1 date · 1 estimated</title><rect x="522" y="999" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1010" text-anchor="middle" font-size="10" fill="#17252d">29%</text></g>
+<g><title>Sun 12:30 · 36% full · 1 date · 1 estimated</title><rect x="610" y="999" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1028" text-anchor="end" font-size="10" font-weight="400">12:45</text>
+<g><title>Mon 12:45 · 47% full · 2 dates · 1 estimated</title><rect x="82" y="1017" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 12:45 · 60% full · 2 dates · 2 estimated</title><rect x="170" y="1017" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1028" text-anchor="middle" font-size="10" fill="#17252d">60%</text></g>
+<g><title>Wed 12:45 · 46% full · 1 date · 1 estimated</title><rect x="258" y="1017" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1028" text-anchor="middle" font-size="10" fill="#17252d">46%</text></g>
+<g><title>Thu 12:45 · 50% full · 1 date · 1 estimated</title><rect x="346" y="1017" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1028" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Fri 12:45 · 32% full · 1 date</title><rect x="434" y="1017" width="84" height="15" rx="3" fill="#b9e4db"/><text x="476" y="1028" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<g><title>Sat 12:45 · 31% full · 1 date · 1 estimated</title><rect x="522" y="1017" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1028" text-anchor="middle" font-size="10" fill="#17252d">31%</text></g>
+<g><title>Sun 12:45 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1017" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1046" text-anchor="end" font-size="10" font-weight="650">13:00</text>
+<g><title>Mon 13:00 · 47% full · 2 dates · 1 estimated</title><rect x="82" y="1035" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 13:00 · 57% full · 2 dates · 1 estimated</title><rect x="170" y="1035" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1046" text-anchor="middle" font-size="10" fill="#17252d">57%</text></g>
+<g><title>Wed 13:00 · 46% full · 1 date · 1 estimated</title><rect x="258" y="1035" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 13:00 · 47% full · 1 date · 1 estimated</title><rect x="346" y="1035" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1046" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Fri 13:00 · 34% full · 1 date · 1 estimated</title><rect x="434" y="1035" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1046" text-anchor="middle" font-size="10" fill="#17252d">34%</text></g>
+<g><title>Sat 13:00 · 33% full · 1 date · 1 estimated</title><rect x="522" y="1035" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1046" text-anchor="middle" font-size="10" fill="#17252d">33%</text></g>
+<g><title>Sun 13:00 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1035" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1064" text-anchor="end" font-size="10" font-weight="400">13:15</text>
+<g><title>Mon 13:15 · 48% full · 2 dates · 1 estimated</title><rect x="82" y="1053" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="1064" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Tue 13:15 · 57% full · 2 dates · 2 estimated</title><rect x="170" y="1053" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 13:15 · 47% full · 1 date · 1 estimated</title><rect x="258" y="1053" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1064" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Thu 13:15 · 45% full · 1 date · 1 estimated</title><rect x="346" y="1053" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1064" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Fri 13:15 · 37% full · 1 date · 1 estimated</title><rect x="434" y="1053" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1064" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sat 13:15 · 35% full · 1 date · 1 estimated</title><rect x="522" y="1053" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1064" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<g><title>Sun 13:15 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1053" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1082" text-anchor="end" font-size="10" font-weight="400">13:30</text>
+<g><title>Mon 13:30 · 48% full · 2 dates · 1 estimated</title><rect x="82" y="1071" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 13:30 · 56% full · 2 dates · 2 estimated</title><rect x="170" y="1071" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1082" text-anchor="middle" font-size="10" fill="#17252d">56%</text></g>
+<g><title>Wed 13:30 · 48% full · 1 date · 1 estimated</title><rect x="258" y="1071" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1082" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Thu 13:30 · 43% full · 1 date</title><rect x="346" y="1071" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="1082" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Fri 13:30 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1071" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1082" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<g><title>Sat 13:30 · 37% full · 1 date</title><rect x="522" y="1071" width="84" height="15" rx="3" fill="#b9e4db"/><text x="564" y="1082" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sun 13:30 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1071" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1100" text-anchor="end" font-size="10" font-weight="400">13:45</text>
+<g><title>Mon 13:45 · 48% full · 2 dates · 1 estimated</title><rect x="82" y="1089" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 13:45 · 55% full · 2 dates · 2 estimated</title><rect x="170" y="1089" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1100" text-anchor="middle" font-size="10" fill="#17252d">55%</text></g>
+<g><title>Wed 13:45 · 48% full · 1 date · 1 estimated</title><rect x="258" y="1089" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 13:45 · 45% full · 1 date · 1 estimated</title><rect x="346" y="1089" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1100" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Fri 13:45 · 41% full · 1 date</title><rect x="434" y="1089" width="84" height="15" rx="3" fill="#78c8b7"/><text x="476" y="1100" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Sat 13:45 · 37% full · 1 date · 1 estimated</title><rect x="522" y="1089" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sun 13:45 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1089" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1118" text-anchor="end" font-size="10" font-weight="650">14:00</text>
+<g><title>Mon 14:00 · 49% full · 2 dates · 1 estimated</title><rect x="82" y="1107" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="1118" text-anchor="middle" font-size="10" fill="#17252d">49%</text></g>
+<g><title>Tue 14:00 · 54% full · 2 dates · 2 estimated</title><rect x="170" y="1107" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1118" text-anchor="middle" font-size="10" fill="#17252d">54%</text></g>
+<g><title>Wed 14:00 · 49% full · 1 date · 1 estimated</title><rect x="258" y="1107" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1118" text-anchor="middle" font-size="10" fill="#17252d">49%</text></g>
+<g><title>Thu 14:00 · 48% full · 1 date · 1 estimated</title><rect x="346" y="1107" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1118" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Fri 14:00 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1107" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 14:00 · 37% full · 1 date · 1 estimated</title><rect x="522" y="1107" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sun 14:00 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1107" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1136" text-anchor="end" font-size="10" font-weight="400">14:15</text>
+<g><title>Mon 14:15 · 52% full · 1 date · 1 estimated</title><rect x="82" y="1125" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="1136" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Tue 14:15 · 53% full · 2 dates · 2 estimated</title><rect x="170" y="1125" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1136" text-anchor="middle" font-size="10" fill="#17252d">53%</text></g>
+<g><title>Wed 14:15 · 49% full · 1 date · 1 estimated</title><rect x="258" y="1125" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 14:15 · 51% full · 1 date · 1 estimated</title><rect x="346" y="1125" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1136" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Fri 14:15 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1125" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 14:15 · 36% full · 1 date · 1 estimated</title><rect x="522" y="1125" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1136" text-anchor="middle" font-size="10" fill="#17252d">36%</text></g>
+<g><title>Sun 14:15 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1125" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1154" text-anchor="end" font-size="10" font-weight="400">14:30</text>
+<g><title>Mon 14:30 · 50% full · 2 dates · 1 estimated</title><rect x="82" y="1143" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="1154" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Tue 14:30 · 52% full · 2 dates · 1 estimated</title><rect x="170" y="1143" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1154" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Wed 14:30 · 50% full · 1 date · 1 estimated</title><rect x="258" y="1143" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1154" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Thu 14:30 · 53% full · 1 date · 1 estimated</title><rect x="346" y="1143" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1154" text-anchor="middle" font-size="10" fill="#17252d">53%</text></g>
+<g><title>Fri 14:30 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1143" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 14:30 · 36% full · 1 date · 1 estimated</title><rect x="522" y="1143" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sun 14:30 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1143" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1172" text-anchor="end" font-size="10" font-weight="400">14:45</text>
+<g><title>Mon 14:45 · 50% full · 2 dates · 1 estimated</title><rect x="82" y="1161" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 14:45 · 51% full · 2 dates · 2 estimated</title><rect x="170" y="1161" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1172" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Wed 14:45 · 50% full · 1 date · 1 estimated</title><rect x="258" y="1161" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 14:45 · 56% full · 1 date · 1 estimated</title><rect x="346" y="1161" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1172" text-anchor="middle" font-size="10" fill="#17252d">56%</text></g>
+<g><title>Fri 14:45 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1161" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 14:45 · 35% full · 1 date · 1 estimated</title><rect x="522" y="1161" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1172" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<g><title>Sun 14:45 · 32% full · 2 dates · 1 estimated</title><rect x="610" y="1161" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1172" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<text x="66" y="1190" text-anchor="end" font-size="10" font-weight="650">15:00</text>
+<g><title>Mon 15:00 · 50% full · 2 dates · 1 estimated</title><rect x="82" y="1179" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 15:00 · 50% full · 2 dates · 2 estimated</title><rect x="170" y="1179" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1190" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Wed 15:00 · 51% full · 1 date · 1 estimated</title><rect x="258" y="1179" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1190" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Thu 15:00 · 59% full · 1 date</title><rect x="346" y="1179" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="1190" text-anchor="middle" font-size="10" fill="#17252d">59%</text></g>
+<g><title>Fri 15:00 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1179" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 15:00 · 35% full · 1 date · 1 estimated</title><rect x="522" y="1179" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sun 15:00 · 36% full · 1 date · 1 estimated</title><rect x="610" y="1179" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1190" text-anchor="middle" font-size="10" fill="#17252d">36%</text></g>
+<text x="66" y="1208" text-anchor="end" font-size="10" font-weight="400">15:15</text>
+<g><title>Mon 15:15 · 51% full · 2 dates · 1 estimated</title><rect x="82" y="1197" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="124" y="1208" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Tue 15:15 · 48% full · 2 dates · 2 estimated</title><rect x="170" y="1197" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1208" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Wed 15:15 · 52% full · 1 date · 1 estimated</title><rect x="258" y="1197" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1208" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Thu 15:15 · 55% full · 1 date · 1 estimated</title><rect x="346" y="1197" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1208" text-anchor="middle" font-size="10" fill="#17252d">55%</text></g>
+<g><title>Fri 15:15 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1197" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 15:15 · 35% full · 1 date</title><rect x="522" y="1197" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<g><title>Sun 15:15 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1197" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1208" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<text x="66" y="1226" text-anchor="end" font-size="10" font-weight="400">15:30</text>
+<g><title>Mon 15:30 · 51% full · 2 dates · 1 estimated</title><rect x="82" y="1215" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Tue 15:30 · 47% full · 2 dates</title><rect x="170" y="1215" width="84" height="15" rx="3" fill="#78c8b7"/><text x="212" y="1226" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Wed 15:30 · 52% full · 1 date · 1 estimated</title><rect x="258" y="1215" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 15:30 · 52% full · 1 date · 1 estimated</title><rect x="346" y="1215" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1226" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Fri 15:30 · 41% full · 1 date · 1 estimated</title><rect x="434" y="1215" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 15:30 · 37% full · 1 date · 1 estimated</title><rect x="522" y="1215" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1226" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sun 15:30 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1215" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1244" text-anchor="end" font-size="10" font-weight="400">15:45</text>
+<g><title>Mon 15:45 · 51% full · 2 dates</title><rect x="82" y="1233" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 15:45 · 47% full · 2 dates · 1 estimated</title><rect x="170" y="1233" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 15:45 · 53% full · 1 date · 1 estimated</title><rect x="258" y="1233" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1244" text-anchor="middle" font-size="10" fill="#17252d">53%</text></g>
+<g><title>Thu 15:45 · 49% full · 1 date · 1 estimated</title><rect x="346" y="1233" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1244" text-anchor="middle" font-size="10" fill="#17252d">49%</text></g>
+<g><title>Fri 15:45 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1233" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1244" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Sat 15:45 · 39% full · 1 date · 1 estimated</title><rect x="522" y="1233" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1244" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<g><title>Sun 15:45 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1233" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1262" text-anchor="end" font-size="10" font-weight="650">16:00</text>
+<g><title>Mon 16:00 · 51% full · 2 dates</title><rect x="82" y="1251" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 16:00 · 46% full · 2 dates · 1 estimated</title><rect x="170" y="1251" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1262" text-anchor="middle" font-size="10" fill="#17252d">46%</text></g>
+<g><title>Wed 16:00 · 53% full · 1 date</title><rect x="258" y="1251" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 16:00 · 45% full · 1 date</title><rect x="346" y="1251" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="1262" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Fri 16:00 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1251" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 16:00 · 41% full · 1 date · 1 estimated</title><rect x="522" y="1251" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1262" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Sun 16:00 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1251" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1280" text-anchor="end" font-size="10" font-weight="400">16:15</text>
+<g><title>Mon 16:15 · 51% full · 2 dates</title><rect x="82" y="1269" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 16:15 · 46% full · 2 dates · 1 estimated</title><rect x="170" y="1269" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 16:15 · 55% full · 1 date · 1 estimated</title><rect x="258" y="1269" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1280" text-anchor="middle" font-size="10" fill="#17252d">55%</text></g>
+<g><title>Thu 16:15 · 52% full · 1 date · 1 estimated</title><rect x="346" y="1269" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1280" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Fri 16:15 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1269" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 16:15 · 43% full · 1 date · 1 estimated</title><rect x="522" y="1269" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1280" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Sun 16:15 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1269" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1298" text-anchor="end" font-size="10" font-weight="400">16:30</text>
+<g><title>Mon 16:30 · 51% full · 2 dates</title><rect x="82" y="1287" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 16:30 · 46% full · 2 dates · 1 estimated</title><rect x="170" y="1287" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 16:30 · 57% full · 1 date · 1 estimated</title><rect x="258" y="1287" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1298" text-anchor="middle" font-size="10" fill="#17252d">57%</text></g>
+<g><title>Thu 16:30 · 59% full · 1 date · 1 estimated</title><rect x="346" y="1287" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1298" text-anchor="middle" font-size="10" fill="#17252d">59%</text></g>
+<g><title>Fri 16:30 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1287" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 16:30 · 45% full · 1 date</title><rect x="522" y="1287" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="1298" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Sun 16:30 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1287" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1316" text-anchor="end" font-size="10" font-weight="400">16:45</text>
+<g><title>Mon 16:45 · 51% full · 2 dates</title><rect x="82" y="1305" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 16:45 · 45% full · 2 dates · 1 estimated</title><rect x="170" y="1305" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1316" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Wed 16:45 · 59% full · 1 date · 1 estimated</title><rect x="258" y="1305" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1316" text-anchor="middle" font-size="10" fill="#17252d">59%</text></g>
+<g><title>Thu 16:45 · 66% full · 1 date · 1 estimated</title><rect x="346" y="1305" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1316" text-anchor="middle" font-size="10" fill="#ffffff">66%</text></g>
+<g><title>Fri 16:45 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1305" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 16:45 · 48% full · 1 date · 1 estimated</title><rect x="522" y="1305" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1316" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Sun 16:45 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1305" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1334" text-anchor="end" font-size="10" font-weight="650">17:00</text>
+<g><title>Mon 17:00 · 51% full · 2 dates</title><rect x="82" y="1323" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 17:00 · 45% full · 2 dates · 1 estimated</title><rect x="170" y="1323" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 17:00 · 61% full · 1 date · 1 estimated</title><rect x="258" y="1323" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1334" text-anchor="middle" font-size="10" fill="#ffffff">61%</text></g>
+<g><title>Thu 17:00 · 73% full · 1 date · 1 estimated</title><rect x="346" y="1323" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1334" text-anchor="middle" font-size="10" fill="#ffffff">73%</text></g>
+<g><title>Fri 17:00 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1323" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 17:00 · 50% full · 1 date · 1 estimated</title><rect x="522" y="1323" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1334" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Sun 17:00 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1323" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1352" text-anchor="end" font-size="10" font-weight="400">17:15</text>
+<g><title>Mon 17:15 · 51% full · 2 dates</title><rect x="82" y="1341" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 17:15 · 44% full · 2 dates · 1 estimated</title><rect x="170" y="1341" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1352" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Wed 17:15 · 62% full · 1 date · 1 estimated</title><rect x="258" y="1341" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1352" text-anchor="middle" font-size="10" fill="#ffffff">62%</text></g>
+<g><title>Thu 17:15 · 80% full · 1 date · 1 estimated</title><rect x="346" y="1341" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1352" text-anchor="middle" font-size="10" fill="#ffffff">80%</text></g>
+<g><title>Fri 17:15 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1341" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 17:15 · 52% full · 1 date · 1 estimated</title><rect x="522" y="1341" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1352" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Sun 17:15 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1341" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1370" text-anchor="end" font-size="10" font-weight="400">17:30</text>
+<g><title>Mon 17:30 · 51% full · 2 dates</title><rect x="82" y="1359" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 17:30 · 44% full · 2 dates · 1 estimated</title><rect x="170" y="1359" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 17:30 · 64% full · 1 date · 1 estimated</title><rect x="258" y="1359" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1370" text-anchor="middle" font-size="10" fill="#ffffff">64%</text></g>
+<g><title>Thu 17:30 · 86% full · 1 date · 1 estimated</title><rect x="346" y="1359" width="84" height="15" rx="3" fill="#154940" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1370" text-anchor="middle" font-size="10" fill="#ffffff">86%</text></g>
+<g><title>Fri 17:30 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1359" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 17:30 · 55% full · 1 date</title><rect x="522" y="1359" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="1370" text-anchor="middle" font-size="10" fill="#17252d">55%</text></g>
+<g><title>Sun 17:30 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1359" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1388" text-anchor="end" font-size="10" font-weight="400">17:45</text>
+<g><title>Mon 17:45 · 51% full · 2 dates</title><rect x="82" y="1377" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 17:45 · 43% full · 2 dates · 1 estimated</title><rect x="170" y="1377" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1388" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Wed 17:45 · 66% full · 1 date · 1 estimated</title><rect x="258" y="1377" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1388" text-anchor="middle" font-size="10" fill="#ffffff">66%</text></g>
+<g><title>Thu 17:45 · 93% full · 1 date</title><rect x="346" y="1377" width="84" height="15" rx="3" fill="#154940"/><text x="388" y="1388" text-anchor="middle" font-size="10" fill="#ffffff">93%</text></g>
+<g><title>Fri 17:45 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1377" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 17:45 · 53% full · 1 date · 1 estimated</title><rect x="522" y="1377" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1388" text-anchor="middle" font-size="10" fill="#17252d">53%</text></g>
+<g><title>Sun 17:45 · 32% full · 2 dates · 1 estimated</title><rect x="610" y="1377" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1388" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<text x="66" y="1406" text-anchor="end" font-size="10" font-weight="650">18:00</text>
+<g><title>Mon 18:00 · 51% full · 2 dates</title><rect x="82" y="1395" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 18:00 · 43% full · 2 dates · 1 estimated</title><rect x="170" y="1395" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 18:00 · 68% full · 1 date</title><rect x="258" y="1395" width="84" height="15" rx="3" fill="#287f71"/><text x="300" y="1406" text-anchor="middle" font-size="10" fill="#ffffff">68%</text></g>
+<g><title>Thu 18:00 · 91% full · 1 date · 1 estimated</title><rect x="346" y="1395" width="84" height="15" rx="3" fill="#154940" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1406" text-anchor="middle" font-size="10" fill="#ffffff">91%</text></g>
+<g><title>Fri 18:00 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1395" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1406" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<g><title>Sat 18:00 · 51% full · 1 date · 1 estimated</title><rect x="522" y="1395" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1406" text-anchor="middle" font-size="10" fill="#17252d">51%</text></g>
+<g><title>Sun 18:00 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1395" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1406" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<text x="66" y="1424" text-anchor="end" font-size="10" font-weight="400">18:15</text>
+<g><title>Mon 18:15 · 51% full · 2 dates</title><rect x="82" y="1413" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 18:15 · 42% full · 2 dates · 1 estimated</title><rect x="170" y="1413" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1424" text-anchor="middle" font-size="10" fill="#17252d">42%</text></g>
+<g><title>Wed 18:15 · 67% full · 1 date · 1 estimated</title><rect x="258" y="1413" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1424" text-anchor="middle" font-size="10" fill="#ffffff">67%</text></g>
+<g><title>Thu 18:15 · 89% full · 1 date · 1 estimated</title><rect x="346" y="1413" width="84" height="15" rx="3" fill="#154940" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1424" text-anchor="middle" font-size="10" fill="#ffffff">89%</text></g>
+<g><title>Fri 18:15 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1413" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 18:15 · 50% full · 1 date · 1 estimated</title><rect x="522" y="1413" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1424" text-anchor="middle" font-size="10" fill="#17252d">50%</text></g>
+<g><title>Sun 18:15 · 37% full · 1 date · 1 estimated</title><rect x="610" y="1413" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1442" text-anchor="end" font-size="10" font-weight="400">18:30</text>
+<g><title>Mon 18:30 · 51% full · 2 dates</title><rect x="82" y="1431" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 18:30 · 42% full · 2 dates · 1 estimated</title><rect x="170" y="1431" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 18:30 · 66% full · 1 date · 1 estimated</title><rect x="258" y="1431" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1442" text-anchor="middle" font-size="10" fill="#ffffff">66%</text></g>
+<g><title>Thu 18:30 · 86% full · 1 date · 1 estimated</title><rect x="346" y="1431" width="84" height="15" rx="3" fill="#154940" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1442" text-anchor="middle" font-size="10" fill="#ffffff">86%</text></g>
+<g><title>Fri 18:30 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1431" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 18:30 · 48% full · 1 date</title><rect x="522" y="1431" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="1442" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Sun 18:30 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1431" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1442" text-anchor="middle" font-size="10" fill="#17252d">38%</text></g>
+<text x="66" y="1460" text-anchor="end" font-size="10" font-weight="400">18:45</text>
+<g><title>Mon 18:45 · 51% full · 2 dates</title><rect x="82" y="1449" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 18:45 · 42% full · 2 dates · 1 estimated</title><rect x="170" y="1449" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Wed 18:45 · 66% full · 1 date · 1 estimated</title><rect x="258" y="1449" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/></g>
+<g><title>Thu 18:45 · 84% full · 1 date · 1 estimated</title><rect x="346" y="1449" width="84" height="15" rx="3" fill="#154940" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1460" text-anchor="middle" font-size="10" fill="#ffffff">84%</text></g>
+<g><title>Fri 18:45 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1449" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 18:45 · 47% full · 1 date · 1 estimated</title><rect x="522" y="1449" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1460" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Sun 18:45 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1449" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1478" text-anchor="end" font-size="10" font-weight="650">19:00</text>
+<g><title>Mon 19:00 · 51% full · 2 dates</title><rect x="82" y="1467" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 19:00 · 41% full · 2 dates · 1 estimated</title><rect x="170" y="1467" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="212" y="1478" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Wed 19:00 · 65% full · 1 date · 1 estimated</title><rect x="258" y="1467" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1478" text-anchor="middle" font-size="10" fill="#ffffff">65%</text></g>
+<g><title>Thu 19:00 · 81% full · 1 date · 1 estimated</title><rect x="346" y="1467" width="84" height="15" rx="3" fill="#154940" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1478" text-anchor="middle" font-size="10" fill="#ffffff">81%</text></g>
+<g><title>Fri 19:00 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1467" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 19:00 · 45% full · 1 date · 1 estimated</title><rect x="522" y="1467" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1478" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Sun 19:00 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1467" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1496" text-anchor="end" font-size="10" font-weight="400">19:15</text>
+<g><title>Mon 19:15 · 51% full · 2 dates</title><rect x="82" y="1485" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 19:15 · 41% full · 2 dates</title><rect x="170" y="1485" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 19:15 · 64% full · 1 date · 1 estimated</title><rect x="258" y="1485" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1496" text-anchor="middle" font-size="10" fill="#ffffff">64%</text></g>
+<g><title>Thu 19:15 · 79% full · 1 date · 1 estimated</title><rect x="346" y="1485" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1496" text-anchor="middle" font-size="10" fill="#ffffff">79%</text></g>
+<g><title>Fri 19:15 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1485" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 19:15 · 44% full · 1 date · 1 estimated</title><rect x="522" y="1485" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1496" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Sun 19:15 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1485" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1514" text-anchor="end" font-size="10" font-weight="400">19:30</text>
+<g><title>Mon 19:30 · 51% full · 2 dates</title><rect x="82" y="1503" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 19:30 · 41% full · 2 dates</title><rect x="170" y="1503" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 19:30 · 63% full · 1 date · 1 estimated</title><rect x="258" y="1503" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1514" text-anchor="middle" font-size="10" fill="#ffffff">63%</text></g>
+<g><title>Thu 19:30 · 77% full · 1 date · 1 estimated</title><rect x="346" y="1503" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1514" text-anchor="middle" font-size="10" fill="#ffffff">77%</text></g>
+<g><title>Fri 19:30 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1503" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 19:30 · 43% full · 1 date · 1 estimated</title><rect x="522" y="1503" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1514" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Sun 19:30 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1503" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1532" text-anchor="end" font-size="10" font-weight="400">19:45</text>
+<g><title>Mon 19:45 · 51% full · 2 dates</title><rect x="82" y="1521" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 19:45 · 41% full · 2 dates</title><rect x="170" y="1521" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 19:45 · 62% full · 1 date · 1 estimated</title><rect x="258" y="1521" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1532" text-anchor="middle" font-size="10" fill="#ffffff">62%</text></g>
+<g><title>Thu 19:45 · 74% full · 1 date · 1 estimated</title><rect x="346" y="1521" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1532" text-anchor="middle" font-size="10" fill="#ffffff">74%</text></g>
+<g><title>Fri 19:45 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1521" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 19:45 · 41% full · 1 date</title><rect x="522" y="1521" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="1532" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Sun 19:45 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1521" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1550" text-anchor="end" font-size="10" font-weight="650">20:00</text>
+<g><title>Mon 20:00 · 51% full · 2 dates</title><rect x="82" y="1539" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 20:00 · 41% full · 2 dates</title><rect x="170" y="1539" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 20:00 · 62% full · 1 date · 1 estimated</title><rect x="258" y="1539" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/></g>
+<g><title>Thu 20:00 · 72% full · 1 date · 1 estimated</title><rect x="346" y="1539" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1550" text-anchor="middle" font-size="10" fill="#ffffff">72%</text></g>
+<g><title>Fri 20:00 · 39% full · 1 date · 1 estimated</title><rect x="434" y="1539" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 20:00 · 43% full · 1 date · 1 estimated</title><rect x="522" y="1539" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1550" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Sun 20:00 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1539" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1568" text-anchor="end" font-size="10" font-weight="400">20:15</text>
+<g><title>Mon 20:15 · 51% full · 2 dates</title><rect x="82" y="1557" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 20:15 · 41% full · 2 dates</title><rect x="170" y="1557" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 20:15 · 61% full · 1 date · 1 estimated</title><rect x="258" y="1557" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1568" text-anchor="middle" font-size="10" fill="#ffffff">61%</text></g>
+<g><title>Thu 20:15 · 70% full · 1 date · 1 estimated</title><rect x="346" y="1557" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1568" text-anchor="middle" font-size="10" fill="#ffffff">70%</text></g>
+<g><title>Fri 20:15 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1557" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1568" text-anchor="middle" font-size="10" fill="#17252d">38%</text></g>
+<g><title>Sat 20:15 · 45% full · 1 date · 1 estimated</title><rect x="522" y="1557" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1568" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Sun 20:15 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1557" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1586" text-anchor="end" font-size="10" font-weight="400">20:30</text>
+<g><title>Mon 20:30 · 51% full · 2 dates</title><rect x="82" y="1575" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 20:30 · 41% full · 2 dates</title><rect x="170" y="1575" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 20:30 · 60% full · 1 date · 1 estimated</title><rect x="258" y="1575" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="300" y="1586" text-anchor="middle" font-size="10" fill="#ffffff">60%</text></g>
+<g><title>Thu 20:30 · 67% full · 1 date · 1 estimated</title><rect x="346" y="1575" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1586" text-anchor="middle" font-size="10" fill="#ffffff">67%</text></g>
+<g><title>Fri 20:30 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1575" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 20:30 · 47% full · 1 date</title><rect x="522" y="1575" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="1586" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Sun 20:30 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1575" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1604" text-anchor="end" font-size="10" font-weight="400">20:45</text>
+<g><title>Mon 20:45 · 51% full · 2 dates</title><rect x="82" y="1593" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 20:45 · 41% full · 2 dates</title><rect x="170" y="1593" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 20:45 · 59% full · 1 date · 1 estimated</title><rect x="258" y="1593" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1604" text-anchor="middle" font-size="10" fill="#17252d">59%</text></g>
+<g><title>Thu 20:45 · 65% full · 1 date · 1 estimated</title><rect x="346" y="1593" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1604" text-anchor="middle" font-size="10" fill="#ffffff">65%</text></g>
+<g><title>Fri 20:45 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1593" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 20:45 · 45% full · 1 date · 1 estimated</title><rect x="522" y="1593" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1604" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Sun 20:45 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1593" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1622" text-anchor="end" font-size="10" font-weight="650">21:00</text>
+<g><title>Mon 21:00 · 51% full · 2 dates</title><rect x="82" y="1611" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 21:00 · 41% full · 2 dates</title><rect x="170" y="1611" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 21:00 · 58% full · 1 date · 1 estimated</title><rect x="258" y="1611" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1622" text-anchor="middle" font-size="10" fill="#17252d">58%</text></g>
+<g><title>Thu 21:00 · 62% full · 1 date · 1 estimated</title><rect x="346" y="1611" width="84" height="15" rx="3" fill="#287f71" stroke="#ffffff" stroke-dasharray="3 2"/><text x="388" y="1622" text-anchor="middle" font-size="10" fill="#ffffff">62%</text></g>
+<g><title>Fri 21:00 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1611" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 21:00 · 44% full · 1 date · 1 estimated</title><rect x="522" y="1611" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1622" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Sun 21:00 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1611" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1640" text-anchor="end" font-size="10" font-weight="400">21:15</text>
+<g><title>Mon 21:15 · 51% full · 2 dates</title><rect x="82" y="1629" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 21:15 · 41% full · 2 dates</title><rect x="170" y="1629" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 21:15 · 58% full · 1 date · 1 estimated</title><rect x="258" y="1629" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Thu 21:15 · 60% full · 1 date</title><rect x="346" y="1629" width="84" height="15" rx="3" fill="#287f71"/><text x="388" y="1640" text-anchor="middle" font-size="10" fill="#ffffff">60%</text></g>
+<g><title>Fri 21:15 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1629" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 21:15 · 43% full · 1 date · 1 estimated</title><rect x="522" y="1629" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1640" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Sun 21:15 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1629" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1658" text-anchor="end" font-size="10" font-weight="400">21:30</text>
+<g><title>Mon 21:30 · 51% full · 2 dates</title><rect x="82" y="1647" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 21:30 · 41% full · 2 dates</title><rect x="170" y="1647" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 21:30 · 57% full · 1 date · 1 estimated</title><rect x="258" y="1647" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="300" y="1658" text-anchor="middle" font-size="10" fill="#17252d">57%</text></g>
+<g><title>Thu 21:30 · 57% full · 1 date · 1 estimated</title><rect x="346" y="1647" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1658" text-anchor="middle" font-size="10" fill="#17252d">57%</text></g>
+<g><title>Fri 21:30 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1647" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 21:30 · 41% full · 1 date · 1 estimated</title><rect x="522" y="1647" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1658" text-anchor="middle" font-size="10" fill="#17252d">41%</text></g>
+<g><title>Sun 21:30 · 38% full · 1 date · 1 estimated</title><rect x="610" y="1647" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1676" text-anchor="end" font-size="10" font-weight="400">21:45</text>
+<g><title>Mon 21:45 · 51% full · 2 dates</title><rect x="82" y="1665" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 21:45 · 41% full · 2 dates</title><rect x="170" y="1665" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 21:45 · 56% full · 1 date</title><rect x="258" y="1665" width="84" height="15" rx="3" fill="#78c8b7"/><text x="300" y="1676" text-anchor="middle" font-size="10" fill="#17252d">56%</text></g>
+<g><title>Thu 21:45 · 55% full · 1 date · 1 estimated</title><rect x="346" y="1665" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1676" text-anchor="middle" font-size="10" fill="#17252d">55%</text></g>
+<g><title>Fri 21:45 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1665" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 21:45 · 40% full · 1 date</title><rect x="522" y="1665" width="84" height="15" rx="3" fill="#78c8b7"/><text x="564" y="1676" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Sun 21:45 · 39% full · 1 date · 1 estimated</title><rect x="610" y="1665" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1676" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<text x="66" y="1694" text-anchor="end" font-size="10" font-weight="650">22:00</text>
+<g><title>Mon 22:00 · 51% full · 2 dates</title><rect x="82" y="1683" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 22:00 · 41% full · 2 dates</title><rect x="170" y="1683" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 22:00 · 56% full · 1 date</title><rect x="258" y="1683" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 22:00 · 52% full · 1 date · 1 estimated</title><rect x="346" y="1683" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1694" text-anchor="middle" font-size="10" fill="#17252d">52%</text></g>
+<g><title>Fri 22:00 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1683" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 22:00 · 39% full · 1 date · 1 estimated</title><rect x="522" y="1683" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1694" text-anchor="middle" font-size="10" fill="#17252d">39%</text></g>
+<g><title>Sun 22:00 · 39% full · 1 date · 1 estimated</title><rect x="610" y="1683" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<text x="66" y="1712" text-anchor="end" font-size="10" font-weight="400">22:15</text>
+<g><title>Mon 22:15 · 51% full · 2 dates</title><rect x="82" y="1701" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 22:15 · 41% full · 2 dates</title><rect x="170" y="1701" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 22:15 · 56% full · 1 date</title><rect x="258" y="1701" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 22:15 · 49% full · 1 date · 1 estimated</title><rect x="346" y="1701" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1712" text-anchor="middle" font-size="10" fill="#17252d">49%</text></g>
+<g><title>Fri 22:15 · 38% full · 1 date · 1 estimated</title><rect x="434" y="1701" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sat 22:15 · 39% full · 1 date · 1 estimated</title><rect x="522" y="1701" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/></g>
+<g><title>Sun 22:15 · 39% full · 1 date</title><rect x="610" y="1701" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<text x="66" y="1730" text-anchor="end" font-size="10" font-weight="400">22:30</text>
+<g><title>Mon 22:30 · 51% full · 2 dates</title><rect x="82" y="1719" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 22:30 · 41% full · 2 dates</title><rect x="170" y="1719" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 22:30 · 56% full · 1 date</title><rect x="258" y="1719" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 22:30 · 47% full · 1 date</title><rect x="346" y="1719" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="1730" text-anchor="middle" font-size="10" fill="#17252d">47%</text></g>
+<g><title>Fri 22:30 · 37% full · 1 date · 1 estimated</title><rect x="434" y="1719" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1730" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sat 22:30 · 38% full · 1 date · 1 estimated</title><rect x="522" y="1719" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1730" text-anchor="middle" font-size="10" fill="#17252d">38%</text></g>
+<g><title>Sun 22:30 · 32% full · 1 date · 1 estimated</title><rect x="610" y="1719" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="652" y="1730" text-anchor="middle" font-size="10" fill="#17252d">32%</text></g>
+<text x="66" y="1748" text-anchor="end" font-size="10" font-weight="400">22:45</text>
+<g><title>Mon 22:45 · 51% full · 2 dates</title><rect x="82" y="1737" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 22:45 · 41% full · 2 dates</title><rect x="170" y="1737" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 22:45 · 56% full · 1 date</title><rect x="258" y="1737" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 22:45 · 44% full · 1 date · 1 estimated</title><rect x="346" y="1737" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1748" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Fri 22:45 · 37% full · 1 date</title><rect x="434" y="1737" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<g><title>Sat 22:45 · 37% full · 1 date · 1 estimated</title><rect x="522" y="1737" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1748" text-anchor="middle" font-size="10" fill="#17252d">37%</text></g>
+<g><title>Sun 22:45 · 25% full · 1 date</title><rect x="610" y="1737" width="84" height="15" rx="3" fill="#b9e4db"/><text x="652" y="1748" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<text x="66" y="1766" text-anchor="end" font-size="10" font-weight="650">23:00</text>
+<g><title>Mon 23:00 · 51% full · 2 dates</title><rect x="82" y="1755" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 23:00 · 41% full · 2 dates</title><rect x="170" y="1755" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 23:00 · 56% full · 1 date</title><rect x="258" y="1755" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 23:00 · 42% full · 1 date · 1 estimated</title><rect x="346" y="1755" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="388" y="1766" text-anchor="middle" font-size="10" fill="#17252d">42%</text></g>
+<g><title>Fri 23:00 · 40% full · 1 date · 1 estimated</title><rect x="434" y="1755" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1766" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Sat 23:00 · 44% full · 2 dates · 1 estimated</title><rect x="522" y="1755" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1766" text-anchor="middle" font-size="10" fill="#17252d">44%</text></g>
+<g><title>Sun 23:00 · 27% full · 2 dates</title><rect x="610" y="1755" width="84" height="15" rx="3" fill="#b9e4db"/><text x="652" y="1766" text-anchor="middle" font-size="10" fill="#17252d">27%</text></g>
+<text x="66" y="1784" text-anchor="end" font-size="10" font-weight="400">23:15</text>
+<g><title>Mon 23:15 · 51% full · 2 dates</title><rect x="82" y="1773" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 23:15 · 41% full · 2 dates</title><rect x="170" y="1773" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 23:15 · 56% full · 1 date</title><rect x="258" y="1773" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 23:15 · 40% full · 1 date</title><rect x="346" y="1773" width="84" height="15" rx="3" fill="#78c8b7"/><text x="388" y="1784" text-anchor="middle" font-size="10" fill="#17252d">40%</text></g>
+<g><title>Fri 23:15 · 43% full · 1 date · 1 estimated</title><rect x="434" y="1773" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1784" text-anchor="middle" font-size="10" fill="#17252d">43%</text></g>
+<g><title>Sat 23:15 · 36% full · 1 date · 1 estimated</title><rect x="522" y="1773" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1784" text-anchor="middle" font-size="10" fill="#17252d">36%</text></g>
+<g><title>Sun 23:15 · 25% full · 1 date</title><rect x="610" y="1773" width="84" height="15" rx="3" fill="#b9e4db"/><text x="652" y="1784" text-anchor="middle" font-size="10" fill="#17252d">25%</text></g>
+<text x="66" y="1802" text-anchor="end" font-size="10" font-weight="400">23:30</text>
+<g><title>Mon 23:30 · 51% full · 2 dates</title><rect x="82" y="1791" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 23:30 · 41% full · 2 dates</title><rect x="170" y="1791" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 23:30 · 56% full · 1 date</title><rect x="258" y="1791" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 23:30 · 40% full · 1 date</title><rect x="346" y="1791" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Fri 23:30 · 45% full · 1 date · 1 estimated</title><rect x="434" y="1791" width="84" height="15" rx="3" fill="#78c8b7" stroke="#17252d" stroke-dasharray="3 2"/><text x="476" y="1802" text-anchor="middle" font-size="10" fill="#17252d">45%</text></g>
+<g><title>Sat 23:30 · 35% full · 1 date · 1 estimated</title><rect x="522" y="1791" width="84" height="15" rx="3" fill="#b9e4db" stroke="#17252d" stroke-dasharray="3 2"/><text x="564" y="1802" text-anchor="middle" font-size="10" fill="#17252d">35%</text></g>
+<g><title>Sun 23:30 · 25% full · 1 date</title><rect x="610" y="1791" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<text x="66" y="1820" text-anchor="end" font-size="10" font-weight="400">23:45</text>
+<g><title>Mon 23:45 · 51% full · 2 dates</title><rect x="82" y="1809" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Tue 23:45 · 41% full · 2 dates</title><rect x="170" y="1809" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Wed 23:45 · 56% full · 1 date</title><rect x="258" y="1809" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Thu 23:45 · 40% full · 1 date</title><rect x="346" y="1809" width="84" height="15" rx="3" fill="#78c8b7"/></g>
+<g><title>Fri 23:45 · 48% full · 1 date</title><rect x="434" y="1809" width="84" height="15" rx="3" fill="#78c8b7"/><text x="476" y="1820" text-anchor="middle" font-size="10" fill="#17252d">48%</text></g>
+<g><title>Sat 23:45 · 35% full · 1 date</title><rect x="522" y="1809" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<g><title>Sun 23:45 · 25% full · 1 date</title><rect x="610" y="1809" width="84" height="15" rx="3" fill="#b9e4db"/></g>
+<text x="24" y="1844" font-size="12">Lighter teal means quieter. Dashed cells include estimates. Gray means closed or no poll.</text>
+<text x="24" y="1867" font-size="13">Last snapshot 2026-12-09 15:18:56 EST · Counts unchanged from previous poll</text></g></svg>

@@ -103,16 +103,17 @@ class TrackerTests(unittest.TestCase):
         ]:
             with self.subTest(utc_time=utc_time):
                 local = datetime.fromisoformat(utc_time).astimezone(tracker.TORONTO)
-                self.assertEqual(tracker.is_regular_open(local, self.schedule), expected)
+                self.assertEqual(tracker.regular_opening_day(local, self.schedule) is not None, expected)
 
     def test_heatmap_weights_each_date_once(self):
         monday = datetime(2026, 11, 9, 18, tzinfo=tracker.TORONTO)
-        rows = [row(monday), row(monday + timedelta(minutes=15)),
+        rows = [row(monday), row(monday + timedelta(minutes=10)),
                 row(monday + timedelta(minutes=30)), row(monday + timedelta(days=7), 100)]
-        cells, weeks = tracker.summarize(rows, self.schedule)
+        cells, weeks, estimates = tracker.summarize(rows, self.schedule)
         area = next(iter(tracker.AREAS))
-        self.assertEqual(cells[area, 0, 18], [0, 1])
+        self.assertEqual(cells[area, 0, 18 * 60], [0, 1])
         self.assertEqual(weeks, 0)
+        self.assertFalse(estimates)
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
             tracker.write_charts(rows, self.schedule, output)
@@ -131,25 +132,29 @@ class TrackerTests(unittest.TestCase):
         recovered_at = start + timedelta(minutes=150)
         snapshots += [row(recovered_at, 21 if index == 0 else 20, area)
                       for index, area in enumerate(tracker.AREAS)]
-        cells, _ = tracker.summarize(snapshots, self.schedule)
+        cells, _, estimates = tracker.summarize(snapshots, self.schedule)
         free_weights = next(iter(tracker.AREAS))
-        self.assertNotIn((free_weights, 0, 5), cells)
-        self.assertEqual(cells[free_weights, 0, 6], [0.2])
-        self.assertEqual(cells[free_weights, 0, 7], [0.2])
-        self.assertEqual(cells[free_weights, 0, 8], [0.21])
+        self.assertNotIn((free_weights, 0, 5 * 60 + 45), cells)
+        self.assertEqual(cells[free_weights, 0, 6 * 60], [0.2])
+        self.assertAlmostEqual(cells[free_weights, 0, 7 * 60][0], 0.205)
+        self.assertEqual(estimates[free_weights, 0, 7 * 60], 1)
+        self.assertEqual(cells[free_weights, 0, 8 * 60], [0.21])
+        self.assertNotIn(("PAC - 2nd Floor - Cardio", 0, 7 * 60), estimates)
 
-    def test_a_gap_with_no_open_hour_polls_stays_blank(self):
+    def test_a_gap_with_no_open_slot_polls_stays_blank(self):
         monday = datetime(2026, 11, 30, 6, 45, tzinfo=tracker.TORONTO)
         snapshots = [row(monday + timedelta(minutes=offset), 20, area)
                      for offset in (0, 90) for area in tracker.AREAS]
         snapshots.extend(row(monday + timedelta(minutes=120), 21, area) for area in tracker.AREAS)
         snapshots.extend(row(monday + timedelta(minutes=150), 20, area) for area in tracker.AREAS)
-        cells, _ = tracker.summarize(snapshots, self.schedule)
+        cells, _, estimates = tracker.summarize(snapshots, self.schedule)
         free_weights = next(iter(tracker.AREAS))
-        self.assertEqual(cells[free_weights, 0, 6], [0.2])
-        self.assertNotIn((free_weights, 0, 7), cells)
-        self.assertAlmostEqual(cells[free_weights, 0, 8][0], 0.205)
-        self.assertEqual(cells[free_weights, 0, 9], [0.2])
+        self.assertEqual(cells[free_weights, 0, 6 * 60 + 45], [0.2])
+        self.assertNotIn((free_weights, 0, 7 * 60), cells)
+        self.assertEqual(cells[free_weights, 0, 8 * 60 + 15], [0.2])
+        self.assertEqual(cells[free_weights, 0, 8 * 60 + 45], [0.21])
+        self.assertEqual(cells[free_weights, 0, 9 * 60 + 15], [0.2])
+        self.assertFalse(estimates)
 
     def test_charts_show_collection_through_flat_feed_and_recovery(self):
         start = datetime(2026, 11, 30, 6, tzinfo=tracker.TORONTO)
@@ -169,23 +174,64 @@ class TrackerTests(unittest.TestCase):
             tracker.write_charts(iter(snapshots), self.schedule, output)
             contents = chart.read_text(encoding="utf-8")
             self.assertIn("Last snapshot 2026-11-30 08:15:00 EST", contents)
-            self.assertIn("Mon 08:00 · 20% full", contents)
+            self.assertIn("Mon 08:00 · 21% full · 1 date · 1 estimated", contents)
             self.assertNotIn("Counts unchanged from previous poll", contents)
 
-    def test_utc_capture_times_use_waterloo_day_and_hour(self):
+    def test_linear_estimates_use_fifteen_minute_slots_and_keep_endpoints(self):
+        start = datetime(2026, 11, 30, 9, 3, tzinfo=tracker.TORONTO)
+        rows = [row(start + timedelta(minutes=15 * index), 50 if index < 8 else 100)
+                for index in range(10)]
+        cells, _, estimates = tracker.summarize(rows, self.schedule)
+        area = next(iter(tracker.AREAS))
+        for index in range(9):
+            key = area, 0, 9 * 60 + 15 * index
+            self.assertEqual(cells[key], [0.5 + index / 16])
+            self.assertEqual(key in estimates, 0 < index < 8)
+        self.assertEqual(cells[area, 0, 11 * 60 + 15], [1])
+        self.assertNotIn((area, 0, 11 * 60 + 15), estimates)
+        chart = tracker.render(area, cells, 0, estimates=estimates)
+        self.assertIn("Mon 10:00 · 75% full · 1 date · 1 estimated", chart)
+        self.assertIn('stroke-dasharray="3 2"', chart)
+
+    def test_utc_capture_times_use_waterloo_day_and_quarter_hour(self):
         rows = [
             row(datetime(2026, 11, 30, 4, 15, tzinfo=timezone.utc), 20),
             row(datetime(2026, 11, 30, 5, 15, tzinfo=timezone.utc), 40),
             row(datetime(2026, 11, 30, 5, 45, tzinfo=timezone.utc), 60),
         ]
-        cells, _ = tracker.summarize(rows, self.schedule)
+        cells, _, _ = tracker.summarize(rows, self.schedule)
         free_weights = next(iter(tracker.AREAS))
-        self.assertEqual(dict(cells), {(free_weights, 6, 23): [0.2], (free_weights, 0, 0): [0.4]})
+        self.assertEqual(dict(cells), {(free_weights, 6, 23 * 60 + 15): [0.2],
+                                       (free_weights, 0, 15): [0.4]})
+
+    def test_render_labels_first_equal_slot_and_restarts_after_a_gap(self):
+        area = next(iter(tracker.AREAS))
+        cells = {
+            (area, 0, 600): [0.6],
+            (area, 0, 615): [0.6, 0.6],
+            (area, 0, 645): [0.6],
+            (area, 0, 660): [0.7],
+            (area, 1, 615): [0.6],
+        }
+        chart = ElementTree.fromstring(tracker.render(area, cells, 0))
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+        labels = {}
+        for group in chart.findall(".//svg:g[svg:title]", ns):
+            title = group.find("svg:title", ns).text
+            label = group.find("svg:text", ns)
+            labels[title] = label.text if label is not None else None
+        self.assertEqual(labels, {
+            "Mon 10:00 · 60% full · 1 date": "60%",
+            "Mon 10:15 · 60% full · 2 dates": None,
+            "Mon 10:45 · 60% full · 1 date": "60%",
+            "Mon 11:00 · 70% full · 1 date": "70%",
+            "Tue 10:15 · 60% full · 1 date": "60%",
+        })
 
     def test_four_complete_weeks_remove_preliminary_label(self):
         start = datetime(2026, 11, 2, 12, tzinfo=tracker.TORONTO)
         rows = [row(start + timedelta(days=offset), offset % 2) for offset in range(28)]
-        cells, weeks = tracker.summarize(rows, self.schedule)
+        cells, weeks, _ = tracker.summarize(rows, self.schedule)
         self.assertEqual(weeks, 4)
         self.assertNotIn("Preliminary", tracker.render(next(iter(tracker.AREAS)), cells, weeks))
 

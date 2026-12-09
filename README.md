@@ -5,15 +5,17 @@ Day-of-week heatmaps for the University of Waterloo PAC Fitness Centre. The trac
 The [Actions tab](https://github.com/Vigggy/pac-occupancy/actions) shows collection status and run history.
 Each heatmap shows the latest successful snapshot in Waterloo time and flags when the portal keeps returning the same counts.
 
-## Typical occupancy by day and hour
+## Typical occupancy by day and 15-minute slot
 
-Each cell shows median percent full and the number of dates sampled, in Waterloo local time. All successful polls during configured opening hours are eligible, including polls that repeat the previous counts. Each date contributes one hourly value, using the median of its polls in that hour. Gray cells indicate closed hours or hours without eligible polls. Four full weeks with at least one observation on each day are required to remove the preliminary label.
+Color shows median percent full in 15-minute Waterloo time slots. Each date contributes one value per slot. When a run of identical reported values ends with a different value, the chart estimates a linear change between the two endpoints for that area and opening session. Dashed cells include estimates. The raw CSV retains the portal values.
 
-![Free weights heatmap](charts/free-weights.svg)
-![Cardio heatmap](charts/cardio.svg)
-![Weight machines heatmap](charts/weight-machines.svg)
-![Functional area heatmap](charts/functional.svg)
-![Warrior Zone heatmap](charts/warrior-zone.svg)
+The percentage appears at the start of each run of equal displayed values. Open a chart to see each cell’s value, sample-date count, and estimate count on hover. Gray cells indicate closed slots or slots without a poll. A gap starts a new run, and a flat stretch without a later change keeps its reported value. The preliminary label remains until four full weeks have at least one observation on each day.
+
+[![Free weights heatmap](charts/free-weights.svg)](charts/free-weights.svg?raw=1)
+[![Cardio heatmap](charts/cardio.svg)](charts/cardio.svg?raw=1)
+[![Weight machines heatmap](charts/weight-machines.svg)](charts/weight-machines.svg?raw=1)
+[![Functional area heatmap](charts/functional.svg)](charts/functional.svg?raw=1)
+[![Warrior Zone heatmap](charts/warrior-zone.svg)](charts/warrior-zone.svg?raw=1)
 
 ## Run locally
 

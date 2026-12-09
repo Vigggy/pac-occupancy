@@ -17,6 +17,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 TORONTO = ZoneInfo("America/Toronto")
+SLOT_MINUTES = 15
+SLOT_DURATION = timedelta(minutes=SLOT_MINUTES)
 SOURCE = "https://warrior.uwaterloo.ca/FacilityOccupancy"
 AREAS = {
     "PAC - 1st Floor - Free Weights": "free-weights",
@@ -135,11 +137,11 @@ def load_schedule(path):
     )
 
 
-def is_regular_open(local, schedule):
+def regular_opening_day(local, schedule):
     terms, exclusions = schedule
     today = local.date()
     if any(start <= today <= end for start, end in exclusions):
-        return False
+        return None
     for opening_day in (today, today - timedelta(days=1)):
         if any(start <= opening_day <= end for start, end in exclusions):
             continue
@@ -151,8 +153,8 @@ def is_regular_open(local, schedule):
             opens = datetime.combine(opening_day, open_at, TORONTO)
             closes = datetime.combine(closing_day, close_at, TORONTO)
             if opens <= local < closes:
-                return True
-    return False
+                return opening_day
+    return None
 
 
 def group_snapshots(rows):
@@ -168,27 +170,57 @@ def summarize(rows, schedule):
     return summarize_snapshots(group_snapshots(rows), schedule)
 
 
+def interpolate_slots(values_by_slot):
+    """Estimate repeated interior slots between different reported values."""
+    plateau = []
+    for slot, value in sorted(values_by_slot.items()):
+        if plateau and slot - plateau[-1][0] != SLOT_DURATION:
+            yield from ((time_slot, observed, False) for time_slot, observed in plateau)
+            plateau.clear()
+        if plateau and value != plateau[0][1]:
+            start, initial = plateau[0]
+            yield start, initial, False
+            for repeated_slot, _ in plateau[1:]:
+                progress = (repeated_slot - start) / (slot - start)
+                yield repeated_slot, initial + (value - initial) * progress, True
+            plateau.clear()
+        plateau.append((slot, value))
+    yield from ((time_slot, observed, False) for time_slot, observed in plateau)
+
+
 def summarize_snapshots(snapshots, schedule):
-    by_date_hour = defaultdict(list)
+    by_session = defaultdict(lambda: defaultdict(list))
     dates_by_week = defaultdict(set)
     for fetched_at, snapshot in snapshots:
         local = fetched_at.astimezone(TORONTO)
-        if not is_regular_open(local, schedule):
+        opening_day = regular_opening_day(local, schedule)
+        if opening_day is None:
             continue
         day = local.date()
+        slot = local.replace(minute=local.minute // SLOT_MINUTES * SLOT_MINUTES,
+                             second=0, microsecond=0).astimezone(timezone.utc)
         for row in snapshot:
             fraction = int(row["headcount"]) / int(row["capacity"])
-            by_date_hour[row["area"], day, local.hour].append(fraction)
+            by_session[row["area"], opening_day][slot].append(fraction)
         dates_by_week[day - timedelta(days=day.weekday())].add(day)
 
     cells = defaultdict(list)
-    for (area, day, hour), fractions in by_date_hour.items():
-        cells[area, day.weekday(), hour].append(median(fractions))
+    estimated_dates = defaultdict(int)
+    for (area, _), readings in by_session.items():
+        observations = {slot: median(values) for slot, values in readings.items()}
+        for slot, fraction, estimated in interpolate_slots(observations):
+            local = slot.astimezone(TORONTO)
+            key = area, local.weekday(), local.hour * 60 + local.minute
+            cells[key].append(fraction)
+            if estimated:
+                estimated_dates[key] += 1
     complete_weeks = sum(len(days) == 7 for days in dates_by_week.values())
-    return cells, complete_weeks
+    return cells, complete_weeks, estimated_dates
 
 
-def render(area, cells, complete_weeks, collection_status="No snapshots collected yet"):
+def render(area, cells, complete_weeks, collection_status="No snapshots collected yet", *, estimates=None):
+    if estimates is None:
+        estimates = {}
     shades = ("#e3f4f0", "#b9e4db", "#78c8b7", "#287f71", "#154940")
     title = area.removeprefix("PAC - ")
     heading = f"{title} occupancy"
@@ -197,12 +229,12 @@ def render(area, cells, complete_weeks, collection_status="No snapshots collecte
     else:
         status = f"{complete_weeks} full weeks observed"
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="796" viewBox="0 0 720 796"'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1890" viewBox="0 0 720 1890"'
         ' role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(heading)}</title>',
-        '<desc id="description">Weekly heatmap of median percent full by local hour. '
-        'Each value includes its number of observed dates. Blank cells have no eligible observations.</desc>',
-        '<rect width="720" height="796" rx="16" fill="#f8fafc"/>',
+        '<desc id="description">Weekly heatmap of median percent full in 15-minute local time slots. '
+        'Dashed cells include estimates. Each value includes its number of sampled dates.</desc>',
+        '<rect width="720" height="1890" rx="16" fill="#f8fafc"/>',
         '<g font-family="system-ui, sans-serif" fill="#17252d">',
         f'<text x="24" y="35" font-size="23" font-weight="700">{escape(heading)}</text>',
         f'<text x="24" y="59" font-size="13">{status} · Waterloo local time</text>',
@@ -210,33 +242,51 @@ def render(area, cells, complete_weeks, collection_status="No snapshots collecte
     for day, name in enumerate(calendar.day_abbr):
         parts.append(f'<text x="{124 + day * 88}" y="88" font-size="13" '
                      f'font-weight="650" text-anchor="middle">{name}</text>')
-    for hour in range(24):
-        y = 99 + hour * 26
-        parts.append(f'<text x="66" y="{y + 16}" text-anchor="end" font-size="12">{hour:02d}:00</text>')
+    previous_percent = [None] * 7
+    for minute in range(0, 24 * 60, SLOT_MINUTES):
+        y = 99 + minute // SLOT_MINUTES * 18
+        hour, quarter = divmod(minute, 60)
+        clock = f"{hour:02d}:{quarter:02d}"
+        weight = "650" if quarter == 0 else "400"
+        parts.append(f'<text x="66" y="{y + 11}" text-anchor="end" font-size="10" '
+                     f'font-weight="{weight}">{clock}</text>')
         for day in range(7):
             x = 82 + day * 88
-            values = cells.get((area, day, hour), [])
+            key = area, day, minute
+            values = cells.get(key, [])
             if not values:
-                parts.append(f'<rect x="{x}" y="{y}" width="84" height="23" rx="4" fill="#e8edf1"/>')
+                previous_percent[day] = None
+                parts.append(f'<rect x="{x}" y="{y}" width="84" height="15" rx="3" fill="#e8edf1"/>')
                 continue
-            percent = round(median(values) * 100)
-            level = min(int(median(values) * 5), 4)
+            fraction = median(values)
+            percent = round(fraction * 100)
+            level = min(int(fraction * 5), 4)
+            dates = "date" if len(values) == 1 else "dates"
+            estimated = estimates.get(key, 0)
             ink = "#ffffff" if level >= 3 else "#17252d"
+            outline = f' stroke="{ink}" stroke-dasharray="3 2"' if estimated else ""
+            details = f" · {estimated} estimated" if estimated else ""
+            label = ""
+            if percent != previous_percent[day]:
+                label = (
+                    f'<text x="{x + 42}" y="{y + 11}" text-anchor="middle" '
+                    f'font-size="10" fill="{ink}">{percent}%</text>'
+                )
             parts.append(
-                f'<g><title>{calendar.day_abbr[day]} {hour:02d}:00 · {percent}% full · '
-                f'{len(values)} dates</title><rect x="{x}" y="{y}" width="84" height="23" '
-                f'rx="4" fill="{shades[level]}"/><text x="{x + 42}" y="{y + 15}" '
-                f'text-anchor="middle" font-size="11" fill="{ink}">{percent}% · {len(values)}</text></g>'
+                f'<g><title>{calendar.day_abbr[day]} {clock} · {percent}% full · '
+                f'{len(values)} {dates}{details}</title><rect x="{x}" y="{y}" width="84" height="15" '
+                f'rx="3" fill="{shades[level]}"{outline}/>{label}</g>'
             )
-    parts.append('<text x="24" y="748" font-size="12">Median % full · number of dates | '
-                 'Lighter teal means quieter. Gray means closed or no eligible poll.</text>')
-    parts.append(f'<text x="24" y="772" font-size="13">{escape(collection_status)}</text></g></svg>')
+            previous_percent[day] = percent
+    parts.append('<text x="24" y="1844" font-size="12">Lighter teal means quieter. '
+                 'Dashed cells include estimates. Gray means closed or no poll.</text>')
+    parts.append(f'<text x="24" y="1867" font-size="13">{escape(collection_status)}</text></g></svg>')
     return "\n".join(parts) + "\n"
 
 
 def write_charts(rows, schedule, output_dir):
     snapshots = group_snapshots(rows)
-    cells, weeks = summarize_snapshots(snapshots, schedule)
+    cells, weeks, estimates = summarize_snapshots(snapshots, schedule)
     collection_status = "No snapshots collected yet"
     if snapshots:
         latest, _ = snapshots[-1]
@@ -250,7 +300,7 @@ def write_charts(rows, schedule, output_dir):
                 collection_status += " · Counts unchanged from previous poll"
     output_dir.mkdir(parents=True, exist_ok=True)
     for area, slug in AREAS.items():
-        chart = render(area, cells, weeks, collection_status)
+        chart = render(area, cells, weeks, collection_status, estimates=estimates)
         (output_dir / f"{slug}.svg").write_text(chart, encoding="utf-8", newline="\n")
 
 
