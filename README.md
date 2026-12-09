@@ -7,9 +7,9 @@ Each heatmap shows the latest successful snapshot in Waterloo time and flags whe
 
 ## Typical occupancy by day and 15-minute slot
 
-Color shows median percent full in 15-minute Waterloo time slots. Each date contributes one value per slot. When a run of identical reported values ends with a different value, the chart estimates a linear change between the two endpoints for that area and opening session. Dashed cells include estimates. The raw CSV retains the portal values.
+Read each day from left to right. Darker blue means busier, and each tile covers 15 minutes in Waterloo local time. Each date contributes one value per slot to the weekly median. When a run of identical reported values ends with a different value, the chart estimates a linear change between the endpoints for that area and opening session. A dotted underline marks any tile that includes estimates. The raw CSV retains the portal values.
 
-The percentage appears at the start of each run of equal displayed values. Open a chart to see each cell’s value, sample-date count, and estimate count on hover. Gray cells indicate closed slots or slots without a poll. A gap starts a new run, and a flat stretch without a later change keeps its reported value. The preliminary label remains until four full weeks have at least one observation on each day.
+Open a chart to see each tile’s value, sample-date count, and estimate count on hover. Pale gray indicates closed slots or slots without a poll. A gap starts a new run, and a flat stretch without a later change keeps its reported value. The preliminary label remains until four full weeks have at least one observation on each day.
 
 [![Free weights heatmap](charts/free-weights.svg)](charts/free-weights.svg?raw=1)
 [![Cardio heatmap](charts/cardio.svg)](charts/cardio.svg?raw=1)

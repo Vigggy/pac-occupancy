@@ -191,7 +191,7 @@ class TrackerTests(unittest.TestCase):
         self.assertNotIn((area, 0, 11 * 60 + 15), estimates)
         chart = tracker.render(area, cells, 0, estimates=estimates)
         self.assertIn("Mon 10:00 · 75% full · 1 date · 1 estimated", chart)
-        self.assertIn('stroke-dasharray="3 2"', chart)
+        self.assertIn('stroke-dasharray="1 2" pointer-events="none"', chart)
 
     def test_utc_capture_times_use_waterloo_day_and_quarter_hour(self):
         rows = [
@@ -204,29 +204,26 @@ class TrackerTests(unittest.TestCase):
         self.assertEqual(dict(cells), {(free_weights, 6, 23 * 60 + 15): [0.2],
                                        (free_weights, 0, 15): [0.4]})
 
-    def test_render_labels_first_equal_slot_and_restarts_after_a_gap(self):
+    def test_render_places_times_across_and_days_down(self):
         area = next(iter(tracker.AREAS))
         cells = {
             (area, 0, 600): [0.6],
             (area, 0, 615): [0.6, 0.6],
-            (area, 0, 645): [0.6],
-            (area, 0, 660): [0.7],
             (area, 1, 615): [0.6],
         }
-        chart = ElementTree.fromstring(tracker.render(area, cells, 0))
+        chart = ElementTree.fromstring(tracker.render(area, cells, 0, estimates={(area, 0, 615): 1}))
         ns = {"svg": "http://www.w3.org/2000/svg"}
-        labels = {}
-        for group in chart.findall(".//svg:g[svg:title]", ns):
-            title = group.find("svg:title", ns).text
-            label = group.find("svg:text", ns)
-            labels[title] = label.text if label is not None else None
-        self.assertEqual(labels, {
-            "Mon 10:00 · 60% full · 1 date": "60%",
-            "Mon 10:15 · 60% full · 2 dates": None,
-            "Mon 10:45 · 60% full · 1 date": "60%",
-            "Mon 11:00 · 70% full · 1 date": "70%",
-            "Tue 10:15 · 60% full · 1 date": "60%",
-        })
+        first, second, next_day = chart.findall(".//svg:g[svg:title]", ns)
+        first_rect, second_rect, next_day_rect = (
+            group.find("svg:rect", ns) for group in (first, second, next_day)
+        )
+        self.assertLess(int(first_rect.get("x")), int(second_rect.get("x")))
+        self.assertEqual(first_rect.get("y"), second_rect.get("y"))
+        self.assertEqual(second_rect.get("x"), next_day_rect.get("x"))
+        self.assertLess(int(second_rect.get("y")), int(next_day_rect.get("y")))
+        self.assertEqual(second.find("svg:title", ns).text, "Mon 10:15 · 60% full · 2 dates · 1 estimated")
+        self.assertIsNotNone(second.find("svg:path", ns))
+        self.assertIsNone(first.find("svg:path", ns))
 
     def test_four_complete_weeks_remove_preliminary_label(self):
         start = datetime(2026, 11, 2, 12, tzinfo=tracker.TORONTO)

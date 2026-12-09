@@ -221,66 +221,84 @@ def summarize_snapshots(snapshots, schedule):
 def render(area, cells, complete_weeks, collection_status="No snapshots collected yet", *, estimates=None):
     if estimates is None:
         estimates = {}
-    shades = ("#e3f4f0", "#b9e4db", "#78c8b7", "#287f71", "#154940")
+    shades = ("#dcecff", "#b1d2fc", "#73a9ed", "#3d73c2", "#244880")
+    ranges = ("0–19%", "20–39%", "40–59%", "60–79%", "80%+")
+    missing = "#e9eef5"
     title = area.removeprefix("PAC - ")
     heading = f"{title} occupancy"
     if complete_weeks < 4:
         status = f"Preliminary · {complete_weeks} of 4 full weeks observed"
     else:
         status = f"{complete_weeks} full weeks observed"
+
+    plot_left, plot_top = 72, 118
+    slot_width, day_height = 9, 33
+    plot_width = 24 * 60 // SLOT_MINUTES * slot_width
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1890" viewBox="0 0 720 1890"'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="418" viewBox="0 0 960 418"'
         ' role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(heading)}</title>',
-        '<desc id="description">Weekly heatmap of median percent full in 15-minute local time slots. '
-        'Dashed cells include estimates. Each value includes its number of sampled dates.</desc>',
-        '<rect width="720" height="1890" rx="16" fill="#f8fafc"/>',
-        '<g font-family="system-ui, sans-serif" fill="#17252d">',
-        f'<text x="24" y="35" font-size="23" font-weight="700">{escape(heading)}</text>',
-        f'<text x="24" y="59" font-size="13">{status} · Waterloo local time</text>',
+        '<desc id="description">Each row is a day of the week. Time runs left to right in 15-minute '
+        'Waterloo time slots. Darker blue means busier. Dotted underlines mark estimates.</desc>',
+        '<rect x="0.5" y="0.5" width="959" height="417" rx="16" fill="#ffffff" stroke="#dbe4ef"/>',
+        '<g font-family="system-ui, -apple-system, sans-serif" fill="#17263e">',
+        f'<text x="24" y="43" font-size="27" font-weight="700">{escape(heading)}</text>',
+        f'<text x="24" y="67" font-size="13" fill="#52647d">Waterloo local time · 15-minute slots · {status}</text>',
+        f'<rect x="{plot_left - 4}" y="{plot_top - 5}" width="{plot_width + 8}" height="234" '
+        'rx="8" fill="#f5f8fc"/>',
     ]
+    for hour in range(0, 25, 3):
+        x = plot_left + hour * 60 // SLOT_MINUTES * slot_width
+        anchor = {0: "start", 24: "end"}.get(hour, "middle")
+        parts.append(f'<text x="{x}" y="103" font-size="11" font-weight="600" '
+                     f'text-anchor="{anchor}" fill="#52647d">{hour:02d}:00</text>')
+        if 0 < hour < 24:
+            parts.append(f'<path d="M{x - 0.5} 110v235" stroke="#c8d5e6"/>')
+
     for day, name in enumerate(calendar.day_abbr):
-        parts.append(f'<text x="{124 + day * 88}" y="88" font-size="13" '
-                     f'font-weight="650" text-anchor="middle">{name}</text>')
-    previous_percent = [None] * 7
-    for minute in range(0, 24 * 60, SLOT_MINUTES):
-        y = 99 + minute // SLOT_MINUTES * 18
-        hour, quarter = divmod(minute, 60)
-        clock = f"{hour:02d}:{quarter:02d}"
-        weight = "650" if quarter == 0 else "400"
-        parts.append(f'<text x="66" y="{y + 11}" text-anchor="end" font-size="10" '
-                     f'font-weight="{weight}">{clock}</text>')
-        for day in range(7):
-            x = 82 + day * 88
+        y = plot_top + day * day_height
+        parts.append(f'<text x="24" y="{y + 17}" font-size="13" font-weight="650">{name}</text>')
+        for minute in range(0, 24 * 60, SLOT_MINUTES):
+            x = plot_left + minute // SLOT_MINUTES * slot_width
             key = area, day, minute
             values = cells.get(key, [])
             if not values:
-                previous_percent[day] = None
-                parts.append(f'<rect x="{x}" y="{y}" width="84" height="15" rx="3" fill="#e8edf1"/>')
+                parts.append(f'<rect x="{x}" y="{y}" width="8" height="24" rx="2" fill="{missing}"/>')
                 continue
+
             fraction = median(values)
             percent = round(fraction * 100)
-            level = min(int(fraction * 5), 4)
+            level = min(percent // 20, len(shades) - 1)
             dates = "date" if len(values) == 1 else "dates"
             estimated = estimates.get(key, 0)
-            ink = "#ffffff" if level >= 3 else "#17252d"
-            outline = f' stroke="{ink}" stroke-dasharray="3 2"' if estimated else ""
             details = f" · {estimated} estimated" if estimated else ""
-            label = ""
-            if percent != previous_percent[day]:
-                label = (
-                    f'<text x="{x + 42}" y="{y + 11}" text-anchor="middle" '
-                    f'font-size="10" fill="{ink}">{percent}%</text>'
-                )
+            hour, quarter = divmod(minute, 60)
+            marker = ""
+            if estimated:
+                ink = "#ffffff" if level >= 3 else "#233d63"
+                marker = (f'<path d="M{x + 1.5} {y + 20}h5" stroke="{ink}" stroke-width="1.25" '
+                          'stroke-linecap="round" stroke-dasharray="1 2" pointer-events="none"/>')
             parts.append(
-                f'<g><title>{calendar.day_abbr[day]} {clock} · {percent}% full · '
-                f'{len(values)} {dates}{details}</title><rect x="{x}" y="{y}" width="84" height="15" '
-                f'rx="3" fill="{shades[level]}"{outline}/>{label}</g>'
+                f'<g><title>{name} {hour:02d}:{quarter:02d} · {percent}% full · '
+                f'{len(values)} {dates}{details}</title><rect x="{x}" y="{y}" width="8" height="24" '
+                f'rx="2" fill="{shades[level]}"/>{marker}</g>'
             )
-            previous_percent[day] = percent
-    parts.append('<text x="24" y="1844" font-size="12">Lighter teal means quieter. '
-                 'Dashed cells include estimates. Gray means closed or no poll.</text>')
-    parts.append(f'<text x="24" y="1867" font-size="13">{escape(collection_status)}</text></g></svg>')
+
+    parts.append('<text x="24" y="370" font-size="12" font-weight="650">% full</text>')
+    for index, (shade, label) in enumerate(zip(shades, ranges)):
+        x = 105 + index * 75
+        parts.append(f'<rect x="{x}" y="358" width="15" height="15" rx="3" fill="{shade}"/>'
+                     f'<text x="{x + 21}" y="370" font-size="11" fill="#52647d">{label}</text>')
+    parts.append(
+        '<rect x="506" y="358" width="15" height="15" rx="3" fill="#b1d2fc"/>'
+        '<path d="M509 369h9" stroke="#233d63" stroke-width="1.25" stroke-linecap="round" '
+        'stroke-dasharray="1 2"/>'
+        '<text x="527" y="370" font-size="11" fill="#52647d">Includes estimates</text>'
+        f'<rect x="647" y="358" width="15" height="15" rx="3" fill="{missing}"/>'
+        '<text x="668" y="370" font-size="11" fill="#52647d">Closed or no poll</text>'
+        f'<text x="24" y="398" font-size="11" fill="#52647d">{escape(collection_status)}</text>'
+        '</g></svg>'
+    )
     return "\n".join(parts) + "\n"
 
 
